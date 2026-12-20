@@ -2,7 +2,7 @@
 
 # 🔧 Mechanical & Manufacturing
 
-129 internships posted in the last 14 days, newest first. Last rebuilt 20 December 2026, 13:03 UTC.
+129 internships posted in the last 14 days, newest first. Last rebuilt 20 December 2026, 13:09 UTC.
 
 [← All categories](../README.md) · [Search every opening on CareerKernel](https://careerkernel.io/?utm_source=github&utm_campaign=internships)
 
@@ -11,8 +11,8 @@
 | **ZMC-US MA ZOLL Medical** | Manufacturing Engineering Co-Op | Pawtucket, RI | 41h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://zoll.wd5.myworkdayjobs.com/zollmedicalcorp/job/Pawtucket-RI/Manufacturing-Engineering-Co-Op_R21171) |
 | **Schlage Lock Company** | Summer Intern – Mechanical Engineer – Indianapolis, IN | Indianapolis, IN - Hague Rd | 41h | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://allegion.wd5.myworkdayjobs.com/careers/job/Indianapolis-IN---Hague-Rd/Summer-Intern---Mechanical-Engineer---Golden--CO_JR37455-2) |
 | **GE Aerospace** | GE Aerospace Research - Advanced Manufacturing Lab - Laser Manufacturing, 2027 Internship | Niskayuna | 41h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Niskayuna/GE-Aerospace-Research---Advanced-Manufacturing-Lab---Laser-Manufacturing--2027-Internship_R5044911-1) |
-| **Corning** | MW Process Engineering Intern - Summer 2027 | Glendale, Arizona, United States, 85301 | 41h | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://careers.corning.com/us/en/job/78103/) |
-| **Corning** | Mechanical Testing Intern - Materials and Mechanics - Summer 2027 | Corning, New York, United States, 14831 | 42h | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://careers.corning.com/us/en/job/80873/) |
+| **Corning** | MW Process Engineering Intern - Summer 2027 | Glendale, Arizona, United States, 85301 | 42h | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://careers.corning.com/us/en/job/78103/) |
+| **Corning** | Mechanical Testing Intern - Materials and Mechanics - Summer 2027 | Corning, New York, United States, 14831 | 43h | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://careers.corning.com/us/en/job/80873/) |
 | **Corning** | Mechanical Engineering Intern - Summer 2027 | Canton, New York, United States, 13617 | 44h | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://careers.corning.com/us/en/job/78095/) |
 | **Corning** | Process Engineer Intern - Summer 2027 | Hemlock, Michigan, United States, 48626 | 46h | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://careers.corning.com/us/en/job/80717/) |
 | **Amgen** | Undergrad Co-op – Manufacturing Continuous Improvement and Capacity Planning | US - California - Thousand Oaks | 47h | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://amgen.wd1.myworkdayjobs.com/Careers/job/US---California---Thousand-Oaks/Undergrad-Co-op---Manufacturing-Continuous-Improvement-and-Capacity-Planning_R-264279) |

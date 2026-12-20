@@ -2,14 +2,14 @@
 
 # 🎨 Design & Product
 
-65 internships posted in the last 14 days, newest first. Last rebuilt 20 December 2026, 13:03 UTC.
+65 internships posted in the last 14 days, newest first. Last rebuilt 20 December 2026, 13:09 UTC.
 
 [← All categories](../README.md) · [Search every opening on CareerKernel](https://careerkernel.io/?utm_source=github&utm_campaign=internships)
 
 | Company | Role | Location | Posted | H-1B history | Apply |
 |---|---|---|---|---|---|
 | **Opus Clip** | Product Manager Intern | Mountain View | 38h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://jobs.ashbyhq.com/opusclip/26ae2e7c-2a11-453f-a661-96431051a939) |
-| **Rubrik Job Board** | Product Management Intern (Identity Resilience), Summer 2027 | Palo Alto, CA | 39h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://www.rubrik.com/company/careers/departments/job.8394140?gh_jid=8394140) |
+| **Rubrik Job Board** | Product Management Intern (Identity Resilience), Summer 2027 | Palo Alto, CA | 40h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://www.rubrik.com/company/careers/departments/job.8394140?gh_jid=8394140) |
 | **Umusic** | Universal Music Group 2027 Summer Internship Program: Brand & Label Opportunities: Creative (Multiple Locations: CA, FL, NY & TN) | 7 Locations | 41h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://umusic.wd5.myworkdayjobs.com/UMGUS/job/Santa-Monica-California/Universal-Music-Group-2027-Summer-Internship-Program--Brand---Label-Opportunities--Creative--Multiple-Locations--CA--FL--NY---TN-_UMG-28540) |
 | **Umusic** | Universal Music Group 2027 Summer Internship Program: Corporate Opportunities: Creative (Multiple Locations: CA & NY) | 2 Locations | 41h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://umusic.wd5.myworkdayjobs.com/UMGUS/job/New-York-New-York/Universal-Music-Group-2027-Summer-Internship-Program--Corporate-Opportunities--Creative--Multiple-Locations--CA---NY-_UMG-28536) |
 | **Generac** | Industrial Design Intern | Waukesha, WI - USA | 41h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://generac.wd5.myworkdayjobs.com/External/job/Waukesha-WI---USA/Industrial-Design-Intern_JR15337) |

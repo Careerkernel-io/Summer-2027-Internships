@@ -2,13 +2,13 @@
 
 # 📈 Business & Finance
 
-438 internships posted in the last 14 days, newest first. Last rebuilt 20 December 2026, 13:03 UTC.
+438 internships posted in the last 14 days, newest first. Last rebuilt 20 December 2026, 13:09 UTC.
 
 [← All categories](../README.md) · [Search every opening on CareerKernel](https://careerkernel.io/?utm_source=github&utm_campaign=internships)
 
 | Company | Role | Location | Posted | H-1B history | Apply |
 |---|---|---|---|---|---|
-| **State Street** | State Street Investment Management - Index Strategy Analyst - 2027 Summer Internship | BOSTON | 26h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://statestreet.wd1.myworkdayjobs.com/Global/job/BOSTON/State-Street-Investment-Management---Index-Strategy-Analyst---2027-Summer-Internship_R-800658) |
+| **State Street** | State Street Investment Management - Index Strategy Analyst - 2027 Summer Internship | BOSTON | 27h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://statestreet.wd1.myworkdayjobs.com/Global/job/BOSTON/State-Street-Investment-Management---Index-Strategy-Analyst---2027-Summer-Internship_R-800658) |
 | **Rubrik Job Board** | Sales Development Representative Internship, Summer 2027 | Austin, TX | 41h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://www.rubrik.com/company/careers/departments/job.8398407?gh_jid=8398407) |
 | **Umusic** | Universal Music Group 2027 Summer Internship Program: Brand & Label Opportunities: Operations (Multiple Locations: CA, FL, NY & TN) | 5 Locations | 41h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://umusic.wd5.myworkdayjobs.com/UMGUS/job/Santa-Monica-California/Universal-Music-Group-2027-Summer-Internship-Program--Brand---Label-Opportunities--Operations--Multiple-Locations--CA--FL--NY---TN-_UMG-28539) |
 | **Umusic** | Universal Music Group 2027 Summer Internship Program: Corporate Opportunities: Operations (Multiple Locations: CA, NY) | 2 Locations | 41h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://umusic.wd5.myworkdayjobs.com/UMGUS/job/Santa-Monica-California/Universal-Music-Group-2027-Summer-Internship-Program--Corporate-Opportunities--Operations--Multiple-Locations--CA--NY-_UMG-28537) |

@@ -2,7 +2,7 @@
 
 # 🦺 Safety & Environmental
 
-16 internships posted in the last 14 days, newest first. Last rebuilt 20 December 2026, 13:03 UTC.
+16 internships posted in the last 14 days, newest first. Last rebuilt 20 December 2026, 13:09 UTC.
 
 [← All categories](../README.md) · [Search every opening on CareerKernel](https://careerkernel.io/?utm_source=github&utm_campaign=internships)
 

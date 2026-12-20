@@ -2,7 +2,7 @@
 
 # 📁 More internships
 
-743 internships posted in the last 14 days, newest first. Last rebuilt 20 December 2026, 13:03 UTC.
+743 internships posted in the last 14 days, newest first. Last rebuilt 20 December 2026, 13:09 UTC.
 
 [← All categories](../README.md) · [Search every opening on CareerKernel](https://careerkernel.io/?utm_source=github&utm_campaign=internships)
 
@@ -24,7 +24,7 @@
 | **CrowdStrike** | Privacy Launch Intern (Summer 2027) | 3 Locations | 41h | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://crowdstrike.wd5.myworkdayjobs.com/CROWDSTRIKECareers/job/USA---Sunnyvale-CA/Privacy-Launch-Intern--Summer-2027-_R30580) |
 | **The Aerospace** | 2027 Thermostructures Undergraduate Intern | El Segundo, CA | 41h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Thermostructures-Undergraduate-Intern_R017323) |
 | **Bristol Myers Squibb** | Upstream Weekend Bioprocess Associate Co-Op (Part-Time) | Devens - MA - US | 41h | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Devens---MA---US/Upstream-Weekend-Bioprocess-Associate-Co-Op--Part-Time-_R1609741) |
-| **Busey** | Commercial and Credit Intern | Champaign, IL - 115 N. Neil St. | 41h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://busey.wd503.myworkdayjobs.com/busey/job/Champaign-IL---115-N-Neil-St/Commercial-and-Credit-Intern_JR102779) |
+| **Busey** | Commercial and Credit Intern | Champaign, IL - 115 N. Neil St. | 42h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://busey.wd503.myworkdayjobs.com/busey/job/Champaign-IL---115-N-Neil-St/Commercial-and-Credit-Intern_JR102779) |
 | **Endurance Services** | Risk Control Intern | USA - GA - Alpharetta | 42h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://endurance.wd103.myworkdayjobs.com/sompointernational/job/USA---GA---Alpharetta/Risk-Control-Intern_R4846) |
 | **Endurance Services** | Data Governance Intern | New York City, New York | 42h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://endurance.wd103.myworkdayjobs.com/sompointernational/job/New-York-City-New-York/Data-Governance-Intern_R4820) |
 | **Endurance Services** | Claims Intern | 2 Locations | 42h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://endurance.wd103.myworkdayjobs.com/sompointernational/job/Alpharetta-Georgia/Claims-Intern_R4659) |
