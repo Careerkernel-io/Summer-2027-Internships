@@ -2,15 +2,15 @@
 
 # ⚙️ Hardware & Electrical
 
-33 internships posted in the last 14 days, newest first. Last rebuilt 20 December 2026, 08:08 UTC.
+33 internships posted in the last 14 days, newest first. Last rebuilt 20 December 2026, 08:34 UTC.
 
 [← All categories](../README.md) · [Search every opening on CareerKernel](https://careerkernel.io/?utm_source=github&utm_campaign=internships)
 
 | Company | Role | Location | Posted | H-1B history | Apply |
 |---|---|---|---|---|---|
-| **Moog** | Intern, Design Engineering - Embedded Systems | Blacksburg, VA | 36h | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://moog.wd5.myworkdayjobs.com/MOOG_External_Career_Site/job/Blacksburg-VA/Intern--Design-Engineering---Embedded-Systems_R-26-22086) |
+| **Moog** | Intern, Design Engineering - Embedded Systems | Blacksburg, VA | 37h | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://moog.wd5.myworkdayjobs.com/MOOG_External_Career_Site/job/Blacksburg-VA/Intern--Design-Engineering---Embedded-Systems_R-26-22086) |
 | **Externa** | Student Assistant – High-Frequency ASIC Design | Upton, NY | 41h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://bnl.wd1.myworkdayjobs.com/Externa/job/Upton-NY/Student-Assistant---High-Frequency-ASIC-Design_JR102849) |
-| **Corning** | Electrical/Controls Engineer Intern - Summer 2027 | Hemlock, Michigan, United States, 48626 | 41h | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://careers.corning.com/us/en/job/80715/) |
+| **Corning** | Electrical/Controls Engineer Intern - Summer 2027 | Hemlock, Michigan, United States, 48626 | 42h | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://careers.corning.com/us/en/job/80715/) |
 | **Dematic Corp. (ILD** | Electrical Apprentice | 5 Locations | 46h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://kiongroup.wd3.myworkdayjobs.com/kiongroup/job/Grand-Rapids-MI-United-States/Electrical-Apprentice_JR-0100549-1) |
 | **Planet** | Intern, Electrical Engineer | San Francisco, CA | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://job-boards.greenhouse.io/planetlabs/jobs/8458174) |
 | **Arcadis** | Electrical Engineer Intern | Columbus, OH, United States, Phoenix, AZ, United States | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://ebcs.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/46832/) |

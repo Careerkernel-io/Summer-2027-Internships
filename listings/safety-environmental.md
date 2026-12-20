@@ -2,13 +2,13 @@
 
 # 🦺 Safety & Environmental
 
-16 internships posted in the last 14 days, newest first. Last rebuilt 20 December 2026, 08:08 UTC.
+16 internships posted in the last 14 days, newest first. Last rebuilt 20 December 2026, 08:34 UTC.
 
 [← All categories](../README.md) · [Search every opening on CareerKernel](https://careerkernel.io/?utm_source=github&utm_campaign=internships)
 
 | Company | Role | Location | Posted | H-1B history | Apply |
 |---|---|---|---|---|---|
-| **Moog** | Intern, EHS | Buffalo, NY | 36h | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://moog.wd5.myworkdayjobs.com/MOOG_External_Career_Site/job/Buffalo-NY/Intern--EHS_R-26-22181) |
+| **Moog** | Intern, EHS | Buffalo, NY | 37h | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://moog.wd5.myworkdayjobs.com/MOOG_External_Career_Site/job/Buffalo-NY/Intern--EHS_R-26-22181) |
 | **Archer Western Construction** | Safety Internship Program - South Central Texas Region 2026 – 2027 | 2 Locations | 46h | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://walshgroup.wd12.myworkdayjobs.com/walshgroup/job/TX_San-Antonio/Safety-Internship-Program---South-Central-Texas-Region-2026---2027_JR17549) |
 | **Airbus Americas** | EHS intern | Tianjin - FAL TJ WC | 47h | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://ag.wd3.myworkdayjobs.com/airbus/job/Tianjin---FAL-TJ-WC/EHS-intern_JR10467011) |
 | **Shamrock Foods** | Summer 2027 - Dairy Food Safety and Quality Assurance Intern | Phoenix, AZ, USA | 2d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://jobs.shamrockfoods.com/us/en/job/SUMME012124/) |

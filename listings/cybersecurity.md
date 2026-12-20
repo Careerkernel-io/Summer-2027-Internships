@@ -2,14 +2,14 @@
 
 # 🔐 Cybersecurity
 
-25 internships posted in the last 14 days, newest first. Last rebuilt 20 December 2026, 08:08 UTC.
+25 internships posted in the last 14 days, newest first. Last rebuilt 20 December 2026, 08:34 UTC.
 
 [← All categories](../README.md) · [Search every opening on CareerKernel](https://careerkernel.io/?utm_source=github&utm_campaign=internships)
 
 | Company | Role | Location | Posted | H-1B history | Apply |
 |---|---|---|---|---|---|
 | **Endurance Services** | Cyber Underwriting Intern | 3 Locations | 37h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://endurance.wd103.myworkdayjobs.com/sompointernational/job/New-York-City-New-York/Cyber-Underwriting-Intern_R4660) |
-| **Braze** | Application Security Intern | New York City | 40h | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://job-boards.greenhouse.io/braze/jobs/8494675) |
+| **Braze** | Application Security Intern | New York City | 41h | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://job-boards.greenhouse.io/braze/jobs/8494675) |
 | **CACI** | Cyber Engineering Intern - Summer 2027 | Aberdeen Proving Ground, MD, US | 46h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://caci.wd1.myworkdayjobs.com/external/job/Aberdeen-Proving-Ground-MD-US/Cyber-Engineering-Intern---Summer-2027_336283) |
 | **Johnson Controls** | BEST Sales Intern - Security Systems | Linthicum-Maryland-United States of America | 46h | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://jci.wd5.myworkdayjobs.com/jci/job/Linthicum-Maryland-United-States-of-America/BEST-Sales-Intern---Security-Systems_WD30287524-1) |
 | **The New York Times** | Cybersecurity Intern | New York, NY | 2d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://job-boards.greenhouse.io/thenewyorktimes/jobs/4765079005) |

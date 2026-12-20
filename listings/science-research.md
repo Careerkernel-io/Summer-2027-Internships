@@ -2,7 +2,7 @@
 
 # 🔬 Science & Research
 
-84 internships posted in the last 14 days, newest first. Last rebuilt 20 December 2026, 08:08 UTC.
+84 internships posted in the last 14 days, newest first. Last rebuilt 20 December 2026, 08:34 UTC.
 
 [← All categories](../README.md) · [Search every opening on CareerKernel](https://careerkernel.io/?utm_source=github&utm_campaign=internships)
 
@@ -10,7 +10,7 @@
 |---|---|---|---|---|---|
 | **GEHC** | Biomedical Equipment Technician Apprentice | Remote | 36h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Remote/Biomedical-Equipment-Technician-Apprentice_R4050714-1) |
 | **GEHC** | Biomedical Equipment Technician Apprentice - Roseville, CA | Remote | 36h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Remote/Biomedical-Equipment-Technician-Apprentice---Roseville--CA_R4051405) |
-| **The Ohio State University** | Stone Lab Student Assistant | Research Stations (Ag Operations) | 41h | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://osu.wd1.myworkdayjobs.com/osucareers/job/Research-Stations-Ag-Operations/Stone-Lab-Student-Assistant_R164474) |
+| **The Ohio State University** | Stone Lab Student Assistant | Research Stations (Ag Operations) | 42h | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://osu.wd1.myworkdayjobs.com/osucareers/job/Research-Stations-Ag-Operations/Stone-Lab-Student-Assistant_R164474) |
 | **CSD** | Clinical Leader Intern - Gilroy | Gilroy, CA - 95020 | 46h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://csdautismservices.wd108.myworkdayjobs.com/CSD_Careers/job/Gilroy-CA---95020/Clinical-Leader-Intern---Gilroy_JR-101953) |
 | **Duke University** | Clinical Research Intern | Durham, NC, US, 27710 | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://careers.duke.edu/job/Durham-Clinical-Research-Intern-NC-27710/1459919700/) |
 | **GEHC** | Biomedical Equipment Technician Apprentice - Oakland/Emeryville, CA | Remote | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Remote/Biomedical-Equipment-Technician-Apprentice_R4051042-2) |
@@ -42,7 +42,7 @@
 | **Trimedx Holdings** | SKILLBRIDGE Biomedical Intern - current active-duty military only | Nashville, TN | 5d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://trimedx.wd1.myworkdayjobs.com/tmx/job/Nashville-TN/SKILLBRIDGE-Biomedical-Intern---current-active-duty-military-only_R15541) |
 | **Trimedx Holdings** | Biomedical Engineering Intern (SKILLBRIDGE) | Winston-Salem, NC, Biddeford, ME | 5d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://trimedx.wd1.myworkdayjobs.com/tmx/job/Winston-Salem-NC/Biomedical-Engineering-Intern--SKILLBRIDGE-_R15538) |
 | **Amgen** | Protein Chemistry Grad Intern-Summer 2027 | US - California - Thousand Oaks | 5d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://amgen.wd1.myworkdayjobs.com/Careers/job/US---California---Thousand-Oaks/Protein-Chemistry-Grad-Intern-Summer-2027_R-264386) |
-| **AstraZeneca** | Biochemistry & Protein Science Summer Intern | US - Gaithersburg - MD | 5d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Gaithersburg---MD/Biochemistry---Protein-Science-Summer-Intern_R-266434) |
+| **AstraZeneca** | Biochemistry & Protein Science Summer Intern | US - Gaithersburg - MD | 6d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Gaithersburg---MD/Biochemistry---Protein-Science-Summer-Intern_R-266434) |
 | **Genentech** | 2027 Summer Intern – Computational Biology & Medicine (CBM), Immunology | South San Francisco, California, United States of America | 6d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://careers.gene.com/us/en/job/202612-132203/) |
 | **Genentech** | 2027 Summer Intern – Computational Biology and Medicine | South San Francisco, California, United States of America | 6d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://careers.gene.com/us/en/job/202612-131498/) |
 | **Genentech** | 2027 Summer Intern - Computational Biology & Medicine | South San Francisco, California, United States of America | 6d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://careers.gene.com/us/en/job/202612-132113/) |

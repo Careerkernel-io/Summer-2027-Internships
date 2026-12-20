@@ -2,7 +2,7 @@
 
 # 📊 Data Science & Analytics
 
-69 internships posted in the last 14 days, newest first. Last rebuilt 20 December 2026, 08:08 UTC.
+69 internships posted in the last 14 days, newest first. Last rebuilt 20 December 2026, 08:34 UTC.
 
 [← All categories](../README.md) · [Search every opening on CareerKernel](https://careerkernel.io/?utm_source=github&utm_campaign=internships)
 
@@ -44,7 +44,7 @@
 | **Catalent** | Analytics Intern | Kansas City, MO | 5d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://catalent.wd1.myworkdayjobs.com/External/job/Kansas-City-MO/Analytics-Intern_0098468) |
 | **Baxter** | Intern - Commercial Analytics | Deerfield, Illinois | 5d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://baxter.wd1.myworkdayjobs.com/baxter/job/Deerfield-Illinois/Intern---Commercial-Analytics_JR-214598-1) |
 | **AutoNation** | Workforce Analytics Intern | AutoNation Business Operations Support | 5d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://autonation.wd5.myworkdayjobs.com/Careers/job/AutoNation-Business-Operations-Support/Workforce-Analytics-Intern_JR2026153953) |
-| **LTFMGTCO LTF Club Management Co** | Location Intelligence, Market Analytics Intern | Corporate 2 | 5d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://lifetime.wd1.myworkdayjobs.com/lifetime/job/Corporate-2/Location-Intelligence--Market-Analytics-Intern_R-178007) |
+| **LTFMGTCO LTF Club Management Co** | Location Intelligence, Market Analytics Intern | Corporate 2 | 6d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://lifetime.wd1.myworkdayjobs.com/lifetime/job/Corporate-2/Location-Intelligence--Market-Analytics-Intern_R-178007) |
 | **Haleon US Holdings** | Biostatistics Industrial Placement | Weybridge St Georges Avenue | 8d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://gsknch.wd3.myworkdayjobs.com/gskcareers/job/Weybridge-St-Georges-Avenue/Biostatistics-Industrial-Placement_547642) |
 | **Accenture** | Data Engineer Intern | — | 8d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Prague/Data-Engineer-Intern_R00329471) |
 | **CVS Health** | Medicare Business Analytics Corporate Internship – Summer 2027 (Undergraduate) | CT - Hartford | 8d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/CT---Hartford/Medicare-Business-Analytics-Corporate-Internship---Summer-2027--Undergraduate-_R1052378) |
