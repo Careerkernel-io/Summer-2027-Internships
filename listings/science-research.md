@@ -2,7 +2,7 @@
 
 # 🔬 Science & Research
 
-84 internships posted in the last 14 days, newest first. Last rebuilt 21 December 2026, 08:48 UTC.
+84 internships posted in the last 14 days, newest first. Last rebuilt 21 December 2026, 12:30 UTC.
 
 [← All categories](../README.md) · [Search every opening on CareerKernel](https://careerkernel.io/?utm_source=github&utm_campaign=internships)
 
@@ -11,11 +11,11 @@
 | **GEHC** | Biomedical Equipment Technician Apprentice | Remote | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Remote/Biomedical-Equipment-Technician-Apprentice_R4050714-1) |
 | **GEHC** | Biomedical Equipment Technician Apprentice - Roseville, CA | Remote | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Remote/Biomedical-Equipment-Technician-Apprentice---Roseville--CA_R4051405) |
 | **The Ohio State University** | Stone Lab Student Assistant | Research Stations (Ag Operations) | 2d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://osu.wd1.myworkdayjobs.com/osucareers/job/Research-Stations-Ag-Operations/Stone-Lab-Student-Assistant_R164474) |
-| **CSD** | Clinical Leader Intern - Gilroy | Gilroy, CA - 95020 | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://csdautismservices.wd108.myworkdayjobs.com/CSD_Careers/job/Gilroy-CA---95020/Clinical-Leader-Intern---Gilroy_JR-101953) |
+| **CSD** | Clinical Leader Intern - Gilroy | Gilroy, CA - 95020 | 3d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://csdautismservices.wd108.myworkdayjobs.com/CSD_Careers/job/Gilroy-CA---95020/Clinical-Leader-Intern---Gilroy_JR-101953) |
 | **Catalent** | Laboratory Intern | Greenville, NC | 3d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://catalent.wd1.myworkdayjobs.com/External/job/Greenville-NC/Laboratory-Intern_0098574) |
 | **Duke University** | Clinical Research Intern | Durham, NC, US, 27710 | 3d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://careers.duke.edu/job/Durham-Clinical-Research-Intern-NC-27710/1459919700/) |
 | **GEHC** | Biomedical Equipment Technician Apprentice - Oakland/Emeryville, CA | Remote | 3d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Remote/Biomedical-Equipment-Technician-Apprentice_R4051042-2) |
-| **Bristol Myers Squibb** | RNA Biology Intern | Cambridge Crossing - MA - US | 3d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Cambridge-Crossing---MA---US/RNA-Biology-Intern_R1609713) |
+| **Bristol Myers Squibb** | RNA Biology Intern | Cambridge Crossing - MA - US | 4d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Cambridge-Crossing---MA---US/RNA-Biology-Intern_R1609713) |
 | **Genentech** | 2027 Fall Intern – Pharma Technical Development – Analytical Development (Wet-Lab) | South San Francisco, California, United States of America | 4d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://careers.gene.com/us/en/job/202612-132174/) |
 | **Genentech** | 2027 Fall Intern - Pharma Technical Development -  Analytical Development – Wet/Dry Lab | South San Francisco, California, United States of America | 4d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://careers.gene.com/us/en/job/202612-132465/) |
 | **Genentech** | 2027 Fall Intern - Pharma Technical Development - Laboratory (Wet-Lab or Dry-Lab) | South San Francisco, California, United States of America | 4d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://careers.gene.com/us/en/job/202612-132478/) |
@@ -40,7 +40,7 @@
 | **Genentech** | Summer Intern -- Computational Chemistry | South San Francisco, California, United States of America | 6d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://careers.gene.com/us/en/job/202612-131520/) |
 | **Genentech** | Clinical Pharmacology Intern | South San Francisco, California, United States of America | 6d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://careers.gene.com/us/en/job/202612-130862/) |
 | **Genentech** | Intern 2027 Summer Intern - Discovery Chemistry | South San Francisco, California, United States of America | 6d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://careers.gene.com/us/en/job/202612-131970/) |
-| **Trimedx Holdings** | Biomedical Engineering Intern (SKILLBRIDGE) | Winston-Salem, NC, Biddeford, ME | 6d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://trimedx.wd1.myworkdayjobs.com/tmx/job/Winston-Salem-NC/Biomedical-Engineering-Intern--SKILLBRIDGE-_R15538) |
+| **Trimedx Holdings** | Biomedical Engineering Intern (SKILLBRIDGE) | Winston-Salem, NC, Biddeford, ME | 7d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://trimedx.wd1.myworkdayjobs.com/tmx/job/Winston-Salem-NC/Biomedical-Engineering-Intern--SKILLBRIDGE-_R15538) |
 | **Amgen** | Protein Chemistry Grad Intern-Summer 2027 | US - California - Thousand Oaks | 7d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://amgen.wd1.myworkdayjobs.com/Careers/job/US---California---Thousand-Oaks/Protein-Chemistry-Grad-Intern-Summer-2027_R-264386) |
 | **AstraZeneca** | Biochemistry & Protein Science Summer Intern | US - Gaithersburg - MD | 7d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Gaithersburg---MD/Biochemistry---Protein-Science-Summer-Intern_R-266434) |
 | **Genentech** | 2027 Summer Intern – Computational Biology & Medicine (CBM), Immunology | South San Francisco, California, United States of America | 7d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://careers.gene.com/us/en/job/202612-132203/) |
@@ -64,11 +64,11 @@
 | **Thrive Counseling** | Registered Clinical Social Work Intern - Fee For Service | FL - Tampa | 9d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://thriveworks.wd5.myworkdayjobs.com/thriveworks/job/FL---Tampa/Registered-Clinical-Social-Work-Intern_JR100035) |
 | **Thrive Counseling** | Remote Registered Clinical Social Work Intern - Fee For Service | FL - Remote | 9d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://thriveworks.wd5.myworkdayjobs.com/thriveworks/job/FL---Remote/Remote-Registered-Clinical-Social-Work-Intern---Fee-For-Service_JR100240) |
 | **The General Hospital** | Biomedical Research Intern | Boston-MA | 9d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://massgeneralbrigham.wd1.myworkdayjobs.com/mgbexternal/job/Boston-MA/Biomedical-Research-Intern_RQ4088247-1) |
-| **GEHC** | Biomedical Equipment Technician Apprentice - Dallas Fort Worth | Remote | 9d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Remote/Job-Posting-Title-Biomedical-Equipment-Technician-Apprentice_R4050434-1) |
+| **GEHC** | Biomedical Equipment Technician Apprentice - Dallas Fort Worth | Remote | 10d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Remote/Job-Posting-Title-Biomedical-Equipment-Technician-Apprentice_R4050434-1) |
 | **HITACHI ENERGY USA** | Intern Health, Safety and Environmental | Hagerstown, Maryland, United States | 10d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Hagerstown-Maryland-United-States/Intern-Health--Safety-and-Environmental_R0155278) |
 | **AstraZeneca** | Biologics Engineering Summer Intern - Multispecific Antibody Engineering | US - Gaithersburg - MD | 10d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Gaithersburg---MD/Biologics-Engineering-Summer-Intern---Multispecific-Antibody-Engineering_R-266307) |
 | **UL Solutions** | Laboratory Technician Apprentice - Process Automation | Northbrook, IL, United States | 10d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11075/) |
-| **TEP** | Student Intern, Environmental Energy Resources | Tucson, AZ - Irvington | 10d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://tep.wd1.myworkdayjobs.com/TEP/job/Tucson-AZ---Irvington/Student-Intern--Environmental-Energy-Resources_JR576) |
+| **TEP** | Student Intern, Environmental Energy Resources | Tucson, AZ - Irvington | 11d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://tep.wd1.myworkdayjobs.com/TEP/job/Tucson-AZ---Irvington/Student-Intern--Environmental-Energy-Resources_JR576) |
 | **Genentech** | 2027 Summer Intern - Computational Biology & Medicine (CBM) Immunology | South San Francisco, California, United States of America | 11d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://careers.gene.com/us/en/job/202611-129665/) |
 | **Clean Harbors** | Receiving Chemist Intern - Summer 2027 | Dolton, IL, United States, La Porte, TX, United States, Cranston, RI, United States +1 more | 11d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/166664/) |
 | **Duke University** | Clinical Apprentice | Durham, NC, US, 27710 | 11d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://careers.duke.edu/job/Durham-Clinical-Apprentice-NC-27710/1449094400/) |
@@ -95,7 +95,7 @@
 
 ---
 
-> ### 8,089 more internships are open right now
+> ### 8,112 more internships are open right now
 >
 > This list is the **last 14 days**. **CareerKernel** holds all 10,583 open internships and 400,000+ other openings from 2,781 employer career pages — searchable by field, location, employer and seniority, with the dead ones already removed and applications autofilled.
 >

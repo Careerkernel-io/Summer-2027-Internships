@@ -2,7 +2,7 @@
 
 # 🔐 Cybersecurity
 
-25 internships posted in the last 14 days, newest first. Last rebuilt 21 December 2026, 08:48 UTC.
+25 internships posted in the last 14 days, newest first. Last rebuilt 21 December 2026, 12:30 UTC.
 
 [← All categories](../README.md) · [Search every opening on CareerKernel](https://careerkernel.io/?utm_source=github&utm_campaign=internships)
 
@@ -10,8 +10,8 @@
 |---|---|---|---|---|---|
 | **Endurance Services** | Cyber Underwriting Intern | 3 Locations | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://endurance.wd103.myworkdayjobs.com/sompointernational/job/New-York-City-New-York/Cyber-Underwriting-Intern_R4660) |
 | **Braze** | Application Security Intern | New York City | 2d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://job-boards.greenhouse.io/braze/jobs/8494675) |
-| **CACI** | Cyber Engineering Intern - Summer 2027 | Aberdeen Proving Ground, MD, US | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://caci.wd1.myworkdayjobs.com/external/job/Aberdeen-Proving-Ground-MD-US/Cyber-Engineering-Intern---Summer-2027_336283) |
-| **Johnson Controls** | BEST Sales Intern - Security Systems | Linthicum-Maryland-United States of America | 2d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://jci.wd5.myworkdayjobs.com/jci/job/Linthicum-Maryland-United-States-of-America/BEST-Sales-Intern---Security-Systems_WD30287524-1) |
+| **CACI** | Cyber Engineering Intern - Summer 2027 | Aberdeen Proving Ground, MD, US | 3d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://caci.wd1.myworkdayjobs.com/external/job/Aberdeen-Proving-Ground-MD-US/Cyber-Engineering-Intern---Summer-2027_336283) |
+| **Johnson Controls** | BEST Sales Intern - Security Systems | Linthicum-Maryland-United States of America | 3d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://jci.wd5.myworkdayjobs.com/jci/job/Linthicum-Maryland-United-States-of-America/BEST-Sales-Intern---Security-Systems_WD30287524-1) |
 | **The New York Times** | Cybersecurity Intern | New York, NY | 3d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://job-boards.greenhouse.io/thenewyorktimes/jobs/4765079005) |
 | **Honeywell** | Cybersecurity Data Engineering & AI/Analytics Intern | Charlotte, NC, United States | 4d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/156200/) |
 | **Allegiant Air** | Intern, Safety and Security - Summer 2027 | Las Vegas, NV | 4d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://jobs.lever.co/allegiantair/e3de3667-7288-46b2-b004-f4777f75f6de) |
@@ -29,14 +29,14 @@
 | **Visa** | Staff Research Scientist, Intern - PhD Quantum Security, Communications, and/or Networking | US - Foster City, CA | 10d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://visa.wd5.myworkdayjobs.com/visa/job/US---Foster-City-CA/Staff-Research-Scientist--Intern---PhD-Quantum-Security--Communications--and-or-Networking_REF091614W-1) |
 | **Salesforce** | Summer 2027 Intern - DevOps Engineer - Security & Government | 2 Locations | 10d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-2) |
 | **Amazon** | Associate Engagement Manager Intern- National Security, AWS Professional Services | Arlington, Virginia, USA | 10d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://www.amazon.jobs/en/jobs/10627155/associate-engagement-manager-intern-national-security-aws-professional-services) |
-| **CareSource Management Services** | 2027 Summer Internship Program - Cybersecurity | Remote | 10d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---Cybersecurity_R14178) |
+| **CareSource Management Services** | 2027 Summer Internship Program - Cybersecurity | Remote | 11d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---Cybersecurity_R14178) |
 | **Aflac** | 2027 Summer Global Security Intern | GA, US, 31999 | 11d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://careers.aflac.com/job/2027-Summer-Global-Security-Intern-GA-31999/1457441800/) |
 | **The General Hospital** | Security Co-op | Boston-MA | 11d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://massgeneralbrigham.wd1.myworkdayjobs.com/mgbexternal/job/Boston-MA/Security-Co-op_RQ4089096) |
 | **Leidos** | Cybersecurity Intern | 3 Locations, Fort Belvoir, VA | 12d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://leidos.wd5.myworkdayjobs.com/External/job/Arlington-VA/Cybersecurity-Intern_R-00195531) |
 
 ---
 
-> ### 8,089 more internships are open right now
+> ### 8,112 more internships are open right now
 >
 > This list is the **last 14 days**. **CareerKernel** holds all 10,583 open internships and 400,000+ other openings from 2,781 employer career pages — searchable by field, location, employer and seniority, with the dead ones already removed and applications autofilled.
 >

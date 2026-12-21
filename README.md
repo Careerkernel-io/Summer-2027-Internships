@@ -4,7 +4,7 @@
 
 # Internships — United States
 
-**2,494 openings posted in the last 14 days** · **553 employers** · **Updated daily** · **Direct application links** · **No promoted listings**
+**2,471 openings posted in the last 14 days** · **548 employers** · **Updated daily** · **Direct application links** · **No promoted listings**
 
 [![Get CareerKernel](https://img.shields.io/badge/Get%20CareerKernel-free%20to%20try-E8432F?style=for-the-badge)](https://careerkernel.io/?utm_source=github&utm_campaign=internships) [![Openings](https://img.shields.io/badge/openings-400%2C000%2B-15402E?style=for-the-badge)](https://careerkernel.io/?utm_source=github&utm_campaign=internships) [![Career pages](https://img.shields.io/badge/career%20pages-2%2C781-15402E?style=for-the-badge)](https://careerkernel.io/?utm_source=github&utm_campaign=internships) [![Updated](https://img.shields.io/badge/updated-daily-15402E?style=for-the-badge)](https://careerkernel.io/?utm_source=github&utm_campaign=internships)
 
@@ -17,10 +17,10 @@ Internships at employers who publish on their own career pages — read straight
 ## What is in this list, and what is not
 
 **10,583 internships are open right now** across these employers. This repository carries the
-**2,494** posted in the last **14 days** — the freshest slice, and the one still
-worth applying to. The other **8,089** are in the app, along with 400,000+ other openings.
+**2,471** posted in the last **14 days** — the freshest slice, and the one still
+worth applying to. The other **8,112** are in the app, along with 400,000+ other openings.
 
-> ### 8,089 more internships are open right now
+> ### 8,112 more internships are open right now
 >
 > This list is the **last 14 days**. **CareerKernel** holds all 10,583 open internships and 400,000+ other openings from 2,781 employer career pages — searchable by field, location, employer and seniority, with the dead ones already removed and applications autofilled.
 >
@@ -35,7 +35,7 @@ worth applying to. The other **8,089** are in the app, along with 400,000+ other
 
 [<img src="assets/app.png" alt="CareerKernel on Windows" width="88%">](https://careerkernel.io/?utm_source=github&utm_campaign=internships)
 
-*Every opening in this repository, plus 8,089 more, plus 400,000+ other roles — on your own machine.*
+*Every opening in this repository, plus 8,112 more, plus 400,000+ other roles — on your own machine.*
 
 </div>
 
@@ -50,21 +50,21 @@ worth applying to. The other **8,089** are in the app, along with 400,000+ other
 | 📊 [Data Science & Analytics](listings/data-science-analytics.md) | 69 |
 | 💻 [Software Engineering](listings/software-engineering.md) | 87 |
 | ⚙️ [Hardware & Electrical](listings/hardware-electrical.md) | 32 |
-| 🔧 [Mechanical & Manufacturing](listings/mechanical-manufacturing.md) | 132 |
+| 🔧 [Mechanical & Manufacturing](listings/mechanical-manufacturing.md) | 130 |
 | 🖥️ [IT & Infrastructure](listings/it-infrastructure.md) | 36 |
-| 📈 [Business & Finance](listings/business-finance.md) | 441 |
+| 📈 [Business & Finance](listings/business-finance.md) | 438 |
 | 🔬 [Science & Research](listings/science-research.md) | 84 |
-| 🏥 [Healthcare & Pharmacy](listings/healthcare-pharmacy.md) | 165 |
+| 🏥 [Healthcare & Pharmacy](listings/healthcare-pharmacy.md) | 161 |
 | 🎨 [Design & Product](listings/design-product.md) | 66 |
 | 🏗️ [Civil & Construction](listings/civil-construction.md) | 33 |
 | 📋 [Project & Program Management](listings/project-program-management.md) | 26 |
 | 🦺 [Safety & Environmental](listings/safety-environmental.md) | 16 |
-| 🔨 [Skilled Trades & Apprenticeships](listings/skilled-trades-apprenticeships.md) | 174 |
+| 🔨 [Skilled Trades & Apprenticeships](listings/skilled-trades-apprenticeships.md) | 172 |
 | 🛍️ [Retail & Hospitality](listings/retail-hospitality.md) | 64 |
-| 🛠️ [Engineering (general)](listings/engineering-general.md) | 157 |
-| 📁 [More internships](listings/more-internships.md) | 767 |
+| 🛠️ [Engineering (general)](listings/engineering-general.md) | 156 |
+| 📁 [More internships](listings/more-internships.md) | 756 |
 
-18 categories · rebuilt every evening · last run **21 December 2026, 08:48 UTC**
+18 categories · rebuilt every evening · last run **21 December 2026, 12:30 UTC**
 
 ---
 
@@ -77,8 +77,8 @@ worth applying to. The other **8,089** are in the app, along with 400,000+ other
 |---|---|---|---|---|---|
 | **Endurance Services** | Cyber Underwriting Intern | 3 Locations | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://endurance.wd103.myworkdayjobs.com/sompointernational/job/New-York-City-New-York/Cyber-Underwriting-Intern_R4660) |
 | **Braze** | Application Security Intern | New York City | 2d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://job-boards.greenhouse.io/braze/jobs/8494675) |
-| **CACI** | Cyber Engineering Intern - Summer 2027 | Aberdeen Proving Ground, MD, US | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://caci.wd1.myworkdayjobs.com/external/job/Aberdeen-Proving-Ground-MD-US/Cyber-Engineering-Intern---Summer-2027_336283) |
-| **Johnson Controls** | BEST Sales Intern - Security Systems | Linthicum-Maryland-United States of America | 2d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://jci.wd5.myworkdayjobs.com/jci/job/Linthicum-Maryland-United-States-of-America/BEST-Sales-Intern---Security-Systems_WD30287524-1) |
+| **CACI** | Cyber Engineering Intern - Summer 2027 | Aberdeen Proving Ground, MD, US | 3d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://caci.wd1.myworkdayjobs.com/external/job/Aberdeen-Proving-Ground-MD-US/Cyber-Engineering-Intern---Summer-2027_336283) |
+| **Johnson Controls** | BEST Sales Intern - Security Systems | Linthicum-Maryland-United States of America | 3d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://jci.wd5.myworkdayjobs.com/jci/job/Linthicum-Maryland-United-States-of-America/BEST-Sales-Intern---Security-Systems_WD30287524-1) |
 | **The New York Times** | Cybersecurity Intern | New York, NY | 3d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://job-boards.greenhouse.io/thenewyorktimes/jobs/4765079005) |
 | **Honeywell** | Cybersecurity Data Engineering & AI/Analytics Intern | Charlotte, NC, United States | 4d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/156200/) |
 | **Allegiant Air** | Intern, Safety and Security - Summer 2027 | Las Vegas, NV | 4d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://jobs.lever.co/allegiantair/e3de3667-7288-46b2-b004-f4777f75f6de) |
@@ -97,12 +97,12 @@ worth applying to. The other **8,089** are in the app, along with 400,000+ other
 |---|---|---|---|---|---|
 | **Proofpoint** | AI Engineer Intern | 7 Locations | 2d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://proofpoint.wd5.myworkdayjobs.com/PROOFPOINTCareers/job/California/AI-Engineer-Intern-Role_R15172-1) |
 | **Tanium** | AI Data Scientist Intern - Summer 2027 | Durham, NC (Hybrid); Emeryville, CA (Hybrid) | 2d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://job-boards.greenhouse.io/tanium/jobs/8176472) |
-| **Accenture** | AI/ML Computational Scientist - Advanced Degree Intern - NAELFY27 | — | 2d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Mountain-View-650-Castro-Corp/AI-ML-Computational-Scientist---Advanced-Degree-Intern---NAELFY27_R00382863) |
+| **Accenture** | AI/ML Computational Scientist - Advanced Degree Intern - NAELFY27 | — | 3d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Mountain-View-650-Castro-Corp/AI-ML-Computational-Scientist---Advanced-Degree-Intern---NAELFY27_R00382863) |
 | **MillerKnoll** | AI Solutions Engineering Intern | MI - Holland | 3d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://millerknoll.wd1.myworkdayjobs.com/millerknoll/job/MI---Holland/AI-Solutions-Engineering-Intern_JR110132-2) |
 | **Pika** | Growth Analytics Intern, Applied AI | Palo Alto HQ | 3d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://jobs.ashbyhq.com/pika/07a2b29b-2b3e-49ab-8faf-83a63b796153) |
 | **Planet** | Intern, Edge AI | San Francisco, CA | 3d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://job-boards.greenhouse.io/planetlabs/jobs/8458821) |
 | **GE Vernova** | AI Partner Assistant Intern | SuZhou | 3d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/SuZhou/AI-Partner-Assistant-Intern_R5062212-2) |
-| **HITACHI ENERGY USA** | Industrial VLM & Knowledge AI Intern | Novi, Michigan, United States | 3d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Novi-Michigan-United-States/Industrial-VLM---Knowledge-AI-Intern_R0156118) |
+| **HITACHI ENERGY USA** | Industrial VLM & Knowledge AI Intern | Novi, Michigan, United States | 4d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Novi-Michigan-United-States/Industrial-VLM---Knowledge-AI-Intern_R0156118) |
 | **Copart of Connecticut** | AI Engineer Intern | Dallas, TX - Headquarters | 4d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/AI-Engineer-Intern_JR113247) |
 | **Vertiv** | AI Intern (January 2027) | Huntsville, AL, United States | 4d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20293061/) |
 
@@ -116,15 +116,15 @@ worth applying to. The other **8,089** are in the app, along with 400,000+ other
 | Company | Role | Location | Posted | H-1B history | Apply |
 |---|---|---|---|---|---|
 | **Kontoor Brands** | Summer Intern, Analytics & Data Governance | Greensboro, NC | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://kbi.wd5.myworkdayjobs.com/Kontoor/job/Greensboro-NC/Summer-Intern--Analytics---Data-Governance_R-20261217-0006) |
-| **Biogen** | Intern, Real World Data Analytics | Remote, USA | 2d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://biibhr.wd3.myworkdayjobs.com/external/job/Remote-USA/Intern--Real-World-Data-Analytics_REQ24750) |
-| **Galderma Laboratories** | Galderma Summer 2027 Intern: Sales Capabilities Data Analyst | Boston | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://galderma.wd3.myworkdayjobs.com/broadbean_external/job/Boston/Galderma-Summer-2027-Intern--Sales-Capabilities-Data-Analyst_JR022286) |
-| **Leidos** | Network Orchestration and Analytics Engineering Intern | 6314 Remote/Teleworker US | 2d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Network-Orchestration-and-Analytics-Engineering-Intern_R-00198788) |
+| **Biogen** | Intern, Real World Data Analytics | Remote, USA | 3d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://biibhr.wd3.myworkdayjobs.com/external/job/Remote-USA/Intern--Real-World-Data-Analytics_REQ24750) |
+| **Galderma Laboratories** | Galderma Summer 2027 Intern: Sales Capabilities Data Analyst | Boston | 3d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://galderma.wd3.myworkdayjobs.com/broadbean_external/job/Boston/Galderma-Summer-2027-Intern--Sales-Capabilities-Data-Analyst_JR022286) |
+| **Leidos** | Network Orchestration and Analytics Engineering Intern | 6314 Remote/Teleworker US | 3d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Network-Orchestration-and-Analytics-Engineering-Intern_R-00198788) |
 | **Roblox** | [2027] Analytics Data Product Intern | San Mateo, CA, United States | 3d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://careers.roblox.com/jobs/8347779?gh_jid=8347779) |
 | **Genentech** | 2027 Summer Intern - Early Clinical Development (Ophthalmology & Biostatistics) | South San Francisco, California, United States of America | 3d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://careers.gene.com/us/en/job/202612-132330/) |
 | **Globalpartners** | Data Engineering Intern | Newton Office | 3d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/Data-Engineering-Intern_R0032318) |
 | **Humana** | Supply Chain & Business Intelligence Intern - Summer 2027 | Remote Ohio | 3d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://humana.wd5.myworkdayjobs.com/HUMANA_External_Career_Site/job/Remote-Ohio/Supply-Chain---Business-Intelligence-Intern---Summer-2027_R-437906) |
 | **Sanofi** | internship 6 months biomarker data sciences | Vitry-sur-Seine | 3d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://sanofi.wd3.myworkdayjobs.com/SANOFICareers/job/Vitry-sur-Seine/internship-6-months-biomarker-data-sciences-_R2883538) |
-| **Kontoor Brands** | Summer Intern - Data Scientist, Demand Planning | Greensboro, NC | 3d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://kbi.wd5.myworkdayjobs.com/Kontoor/job/Greensboro-NC/Summer-Intern---Data-Scientist--Demand-Planning_R-20261216-0011) |
+| **Kontoor Brands** | Summer Intern - Data Scientist, Demand Planning | Greensboro, NC | 4d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://kbi.wd5.myworkdayjobs.com/Kontoor/job/Greensboro-NC/Summer-Intern---Data-Scientist--Demand-Planning_R-20261216-0011) |
 
 **[See all 69 →](listings/data-science-analytics.md)**
 
@@ -135,16 +135,16 @@ worth applying to. The other **8,089** are in the app, along with 400,000+ other
 
 | Company | Role | Location | Posted | H-1B history | Apply |
 |---|---|---|---|---|---|
-| **Clera** | Product Engineer Intern, Mobile | United States | 39h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://jobs.ashbyhq.com/Clera/75aac028-a5c2-4947-bf89-65da8818b96f) |
+| **Clera** | Product Engineer Intern, Mobile | United States | 43h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://jobs.ashbyhq.com/Clera/75aac028-a5c2-4947-bf89-65da8818b96f) |
 | **Aggreko** | Software Engineering Intern- Summer 2027 | Glasgow | 2d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://aggreko.wd3.myworkdayjobs.com/Aggreko_Careers_1/job/Glasgow/Software-Engineering-Intern--Summer-2027_JR22790) |
 | **Rubrik Job Board** | Software Engineering Intern, Summer 2027 | Palo Alto, CA | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://www.rubrik.com/company/careers/departments/job.8187334?gh_jid=8187334) |
 | **Proofpoint** | Software Engineer Intern | Sunnyvale, CA, 3 Locations | 2d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://proofpoint.wd5.myworkdayjobs.com/PROOFPOINTCareers/job/Sunnyvale-CA/Software-Engineer-Intern_R15177-1) |
 | **Schlage Lock Company** | Summer Intern -- Product Assurance Test Engineer | Farmington, CT | 2d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://allegion.wd5.myworkdayjobs.com/careers/job/Farmington-CT/Summer-Intern----Product-Assurance-Test-Engineer_JR38645-1) |
 | **USA Donaldson Company** | Marketing Intern - Mobile Solutions Aftermarket | Bloomington, MN (USA) | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://donaldson.wd115.myworkdayjobs.com/donaldsoncareers/job/Bloomington-MN-USA/Marketing-Intern---Mobile-Solutions-Aftermarket_JR-28615) |
 | **Corning** | Software Engineering Intern - Summer 2027 | Fairport, New York, United States, 14450 | 2d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://careers.corning.com/us/en/job/80863/) |
-| **Silvus Technologies** | Intern C# Developer | Glasgow, UK (ZUK118) | 2d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://motorolasolutions.wd5.myworkdayjobs.com/careers/job/Glasgow-UK-ZUK118/Intern-C--Developer_R70541) |
-| **HP** | Software and Engineering Intern Roles - Imaging and Print | Corvallis, Oregon, United States | 2d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://hp.wd5.myworkdayjobs.com/externalcareersite/job/Corvallis-Oregon-United-States/Software-and-Engineering-Intern-Roles---Imaging-and-Print_3168142-1) |
-| **Copart of Connecticut** | Software Engineer Intern | Dallas, TX - Headquarters | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineer-Intern_JR113397) |
+| **Silvus Technologies** | Intern C# Developer | Glasgow, UK (ZUK118) | 3d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://motorolasolutions.wd5.myworkdayjobs.com/careers/job/Glasgow-UK-ZUK118/Intern-C--Developer_R70541) |
+| **HP** | Software and Engineering Intern Roles - Imaging and Print | Corvallis, Oregon, United States | 3d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://hp.wd5.myworkdayjobs.com/externalcareersite/job/Corvallis-Oregon-United-States/Software-and-Engineering-Intern-Roles---Imaging-and-Print_3168142-1) |
+| **Copart of Connecticut** | Software Engineer Intern | Dallas, TX - Headquarters | 3d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineer-Intern_JR113397) |
 
 **[See all 87 →](listings/software-engineering.md)**
 
@@ -159,11 +159,11 @@ worth applying to. The other **8,089** are in the app, along with 400,000+ other
 | **Moog** | Intern, Design Engineering - Embedded Systems | Blacksburg, VA | 2d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://moog.wd5.myworkdayjobs.com/MOOG_External_Career_Site/job/Blacksburg-VA/Intern--Design-Engineering---Embedded-Systems_R-26-22086) |
 | **Externa** | Student Assistant – High-Frequency ASIC Design | Upton, NY | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://bnl.wd1.myworkdayjobs.com/Externa/job/Upton-NY/Student-Assistant---High-Frequency-ASIC-Design_JR102849) |
 | **Corning** | Electrical/Controls Engineer Intern - Summer 2027 | Hemlock, Michigan, United States, 48626 | 2d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://careers.corning.com/us/en/job/80715/) |
-| **Dematic Corp. (ILD** | Electrical Apprentice | 5 Locations | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://kiongroup.wd3.myworkdayjobs.com/kiongroup/job/Grand-Rapids-MI-United-States/Electrical-Apprentice_JR-0100549-1) |
+| **Dematic Corp. (ILD** | Electrical Apprentice | 5 Locations | 3d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://kiongroup.wd3.myworkdayjobs.com/kiongroup/job/Grand-Rapids-MI-United-States/Electrical-Apprentice_JR-0100549-1) |
 | **FormFactor** | Semiconductor Engineering Intern | Farmers Branch, TX | 3d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://formfactor.wd1.myworkdayjobs.com/ffi-careers/job/Farmers-Branch-TX/Semiconductor-Engineering-Intern_JR101654) |
 | **Planet** | Intern, Electrical Engineer | San Francisco, CA | 3d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://job-boards.greenhouse.io/planetlabs/jobs/8458174) |
 | **Arcadis** | Electrical Engineer Intern | Columbus, OH, United States, Phoenix, AZ, United States | 3d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://ebcs.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/46832/) |
-| **AeroVironment** | Electrical Engineering Intern | San Luis Obispo, CA, Moorpark, CA, Sunrise, FL +2 more | 3d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://avav.wd1.myworkdayjobs.com/avav/job/San-Luis-Obispo-CA/Electrical-Engineering-Intern_9639) |
+| **AeroVironment** | Electrical Engineering Intern | San Luis Obispo, CA, Moorpark, CA, Sunrise, FL +2 more | 4d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://avav.wd1.myworkdayjobs.com/avav/job/San-Luis-Obispo-CA/Electrical-Engineering-Intern_9639) |
 | **Vertiv** | Electrical Engineering Intern (Spring/Winter 2027) | United States | 4d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20293044/) |
 
 **[See all 32 →](listings/hardware-electrical.md)**
@@ -171,7 +171,7 @@ worth applying to. The other **8,089** are in the app, along with 400,000+ other
 </details>
 
 <details>
-<summary><b>🔧 Mechanical & Manufacturing</b> — 132 openings</summary>
+<summary><b>🔧 Mechanical & Manufacturing</b> — 130 openings</summary>
 
 | Company | Role | Location | Posted | H-1B history | Apply |
 |---|---|---|---|---|---|
@@ -184,9 +184,9 @@ worth applying to. The other **8,089** are in the app, along with 400,000+ other
 | **Corning** | Process Engineer Intern - Summer 2027 | Hemlock, Michigan, United States, 48626 | 2d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://careers.corning.com/us/en/job/80717/) |
 | **Amgen** | Undergrad Co-op – Manufacturing Continuous Improvement and Capacity Planning | US - California - Thousand Oaks | 2d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://amgen.wd1.myworkdayjobs.com/Careers/job/US---California---Thousand-Oaks/Undergrad-Co-op---Manufacturing-Continuous-Improvement-and-Capacity-Planning_R-264279) |
 | **Viavi Solutions** | Mechanical Engineering Intern | St. Etienne, FRA | 2d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://viavisolutions.wd1.myworkdayjobs.com/careers/job/St-Etienne-FRA/Mechanical-Engineering-Intern_260005498) |
-| **ASML US** | Internship - Process Engineer (Metrology, Inspection, and QC) | Wilton, CT, USA | 2d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Process-Engineer--Metrology--Inspection--and-QC-_J-00360201) |
+| **ASML US** | Internship - Process Engineer (Metrology, Inspection, and QC) | Wilton, CT, USA | 3d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Process-Engineer--Metrology--Inspection--and-QC-_J-00360201) |
 
-**[See all 132 →](listings/mechanical-manufacturing.md)**
+**[See all 130 →](listings/mechanical-manufacturing.md)**
 
 </details>
 
@@ -197,26 +197,26 @@ worth applying to. The other **8,089** are in the app, along with 400,000+ other
 |---|---|---|---|---|---|
 | **ETCH East Tennessee Children's Hospital Association** | IT Intern-  6 Month Temporary Role, No Benefits | Knoxville, TN | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://etch.wd5.myworkdayjobs.com/etch/job/Knoxville-TN/IT-Intern---6-Month-Temporary-Role--No-Benefits_JR103866-1) |
 | **Generac** | Intern IT - Desk Support | Waukesha, WI - USA | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://generac.wd5.myworkdayjobs.com/External/job/Waukesha-WI---USA/Intern-IT---Desk-Support_JR19287) |
-| **Nvidia** | Flow Network Modeling and CFD Digital Twins Intern- Summer 2027 | 2 Locations | 2d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Flow-Network-Modeling-and-CFD-Digital-Twins-Intern--Summer-2027---Heat-Rejection_JR2031622) |
-| **Accenture** | Cloud Transformation Internship | — | 2d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Assago-Via-del-Mulino-11a/Cloud-Transformation-Internship_R00355331) |
+| **Nvidia** | Flow Network Modeling and CFD Digital Twins Intern- Summer 2027 | 2 Locations | 3d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Flow-Network-Modeling-and-CFD-Digital-Twins-Intern--Summer-2027---Heat-Rejection_JR2031622) |
+| **Accenture** | Cloud Transformation Internship | — | 3d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Assago-Via-del-Mulino-11a/Cloud-Transformation-Internship_R00355331) |
 | **Trimble** | Technical Support Intern | US - CA, San Diego | 3d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://trimble.wd1.myworkdayjobs.com/TRIMBLECareers/job/US---CA-San-Diego/Intern-Undergraduate---Non-Technical_R58224) |
 | **CF Industries** | 2027 Information Technology Internship | Northbrook,Il | 3d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://cfindustries.wd1.myworkdayjobs.com/Careers/job/NorthbrookIl/XMLNAME-2027-Information-Technology-Internship_R0008533) |
 | **Dow** | 2026–2027 Campus Internship – Information Technology | 2 Locations | 3d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://dow.wd1.myworkdayjobs.com/externalcareers/job/Midland-MI-USA/XMLNAME-2026-2027-Campus-Internship---Information-Technology_R2068953) |
-| **Vanguard** | College to Corporate IT Internship - Technical Product Manager | 3 Locations | 3d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Malvern-PA/College-to-Corporate-IT-Internship---Technical-Product-Manager_181969) |
-| **Regal Rexnord** | Information Technology Co-Op | Lincoln, Missouri, United States | 3d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://regalrexnord.wd1.myworkdayjobs.com/Careers/job/Lincoln-Missouri-United-States/Information-Technology-Co-Op_R26_06650) |
-| **LabCorp** | Intern - IT Business Analyst | 2 Locations | 3d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://labcorp.wd1.myworkdayjobs.com/External/job/Burlington-NC/Intern---IT-Business-Analyst_2644382) |
+| **Vanguard** | College to Corporate IT Internship - Technical Product Manager | 3 Locations | 4d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Malvern-PA/College-to-Corporate-IT-Internship---Technical-Product-Manager_181969) |
+| **Regal Rexnord** | Information Technology Co-Op | Lincoln, Missouri, United States | 4d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://regalrexnord.wd1.myworkdayjobs.com/Careers/job/Lincoln-Missouri-United-States/Information-Technology-Co-Op_R26_06650) |
+| **LabCorp** | Intern - IT Business Analyst | 2 Locations | 4d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://labcorp.wd1.myworkdayjobs.com/External/job/Burlington-NC/Intern---IT-Business-Analyst_2644382) |
 
 **[See all 36 →](listings/it-infrastructure.md)**
 
 </details>
 
 <details>
-<summary><b>📈 Business & Finance</b> — 441 openings</summary>
+<summary><b>📈 Business & Finance</b> — 438 openings</summary>
 
 | Company | Role | Location | Posted | H-1B history | Apply |
 |---|---|---|---|---|---|
-| **Caterpillar** | Human Resources - 12 Month Placement Student | Larne, County Antrim | 25h | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Larne-County-Antrim/Human-Resources---12-Month-Placement-Student_R0000395300) |
-| **State Street** | State Street Investment Management - Index Strategy Analyst - 2027 Summer Internship | BOSTON | 46h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://statestreet.wd1.myworkdayjobs.com/Global/job/BOSTON/State-Street-Investment-Management---Index-Strategy-Analyst---2027-Summer-Internship_R-800658) |
+| **Caterpillar** | Human Resources - 12 Month Placement Student | Larne, County Antrim | 28h | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Larne-County-Antrim/Human-Resources---12-Month-Placement-Student_R0000395300) |
+| **State Street** | State Street Investment Management - Index Strategy Analyst - 2027 Summer Internship | BOSTON | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://statestreet.wd1.myworkdayjobs.com/Global/job/BOSTON/State-Street-Investment-Management---Index-Strategy-Analyst---2027-Summer-Internship_R-800658) |
 | **Rubrik Job Board** | Sales Development Representative Internship, Summer 2027 | Austin, TX | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://www.rubrik.com/company/careers/departments/job.8398407?gh_jid=8398407) |
 | **Umusic** | Universal Music Group 2027 Summer Internship Program: Brand & Label Opportunities: Operations (Multiple Locations: CA, FL, NY & TN) | 5 Locations | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://umusic.wd5.myworkdayjobs.com/UMGUS/job/Santa-Monica-California/Universal-Music-Group-2027-Summer-Internship-Program--Brand---Label-Opportunities--Operations--Multiple-Locations--CA--FL--NY---TN-_UMG-28539) |
 | **Umusic** | Universal Music Group 2027 Summer Internship Program: Corporate Opportunities: Operations (Multiple Locations: CA, NY) | 2 Locations | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://umusic.wd5.myworkdayjobs.com/UMGUS/job/Santa-Monica-California/Universal-Music-Group-2027-Summer-Internship-Program--Corporate-Opportunities--Operations--Multiple-Locations--CA--NY-_UMG-28537) |
@@ -226,7 +226,7 @@ worth applying to. The other **8,089** are in the app, along with 400,000+ other
 | **GE Vernova** | Supply Chain Intern | Parsippany | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Parsippany/Supply-Chain-Intern_R5050338) |
 | **Chevron** | HR Operations Intern | 2 Locations | 2d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://chevron.wd5.myworkdayjobs.com/Jobs/job/Caracas-Dependencias-Federales-Venezuela/HR-Operations-Intern_R000075343) |
 
-**[See all 441 →](listings/business-finance.md)**
+**[See all 438 →](listings/business-finance.md)**
 
 </details>
 
@@ -238,11 +238,11 @@ worth applying to. The other **8,089** are in the app, along with 400,000+ other
 | **GEHC** | Biomedical Equipment Technician Apprentice | Remote | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Remote/Biomedical-Equipment-Technician-Apprentice_R4050714-1) |
 | **GEHC** | Biomedical Equipment Technician Apprentice - Roseville, CA | Remote | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Remote/Biomedical-Equipment-Technician-Apprentice---Roseville--CA_R4051405) |
 | **The Ohio State University** | Stone Lab Student Assistant | Research Stations (Ag Operations) | 2d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://osu.wd1.myworkdayjobs.com/osucareers/job/Research-Stations-Ag-Operations/Stone-Lab-Student-Assistant_R164474) |
-| **CSD** | Clinical Leader Intern - Gilroy | Gilroy, CA - 95020 | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://csdautismservices.wd108.myworkdayjobs.com/CSD_Careers/job/Gilroy-CA---95020/Clinical-Leader-Intern---Gilroy_JR-101953) |
+| **CSD** | Clinical Leader Intern - Gilroy | Gilroy, CA - 95020 | 3d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://csdautismservices.wd108.myworkdayjobs.com/CSD_Careers/job/Gilroy-CA---95020/Clinical-Leader-Intern---Gilroy_JR-101953) |
 | **Catalent** | Laboratory Intern | Greenville, NC | 3d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://catalent.wd1.myworkdayjobs.com/External/job/Greenville-NC/Laboratory-Intern_0098574) |
 | **Duke University** | Clinical Research Intern | Durham, NC, US, 27710 | 3d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://careers.duke.edu/job/Durham-Clinical-Research-Intern-NC-27710/1459919700/) |
 | **GEHC** | Biomedical Equipment Technician Apprentice - Oakland/Emeryville, CA | Remote | 3d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Remote/Biomedical-Equipment-Technician-Apprentice_R4051042-2) |
-| **Bristol Myers Squibb** | RNA Biology Intern | Cambridge Crossing - MA - US | 3d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Cambridge-Crossing---MA---US/RNA-Biology-Intern_R1609713) |
+| **Bristol Myers Squibb** | RNA Biology Intern | Cambridge Crossing - MA - US | 4d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Cambridge-Crossing---MA---US/RNA-Biology-Intern_R1609713) |
 | **Genentech** | 2027 Fall Intern – Pharma Technical Development – Analytical Development (Wet-Lab) | South San Francisco, California, United States of America | 4d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://careers.gene.com/us/en/job/202612-132174/) |
 | **Genentech** | 2027 Fall Intern - Pharma Technical Development -  Analytical Development – Wet/Dry Lab | South San Francisco, California, United States of America | 4d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://careers.gene.com/us/en/job/202612-132465/) |
 
@@ -251,22 +251,22 @@ worth applying to. The other **8,089** are in the app, along with 400,000+ other
 </details>
 
 <details>
-<summary><b>🏥 Healthcare & Pharmacy</b> — 165 openings</summary>
+<summary><b>🏥 Healthcare & Pharmacy</b> — 161 openings</summary>
 
 | Company | Role | Location | Posted | H-1B history | Apply |
 |---|---|---|---|---|---|
-| **Walmart** | (USA) Pharmacy Pre-Grad Intern - WM | (USA) WV SOUTH CHARLESTON 02036 WM SUPERCENTER, (USA) TX MESQUITE 00789 WM SUPERCENTER, (USA) TX SAN MARCOS 00404 WM SUPERCENTER +17 more | 25h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://walmart.wd504.myworkdayjobs.com/walmartexternal/job/Bardstown-KY/XMLNAME--USA--Pharmacy-Pre-Grad-Intern---WM_R-2740764) |
+| **Walmart** | (USA) Pharmacy Pre-Grad Intern - WM | (USA) WV SOUTH CHARLESTON 02036 WM SUPERCENTER, (USA) TX MESQUITE 00789 WM SUPERCENTER, (USA) TX SAN MARCOS 00404 WM SUPERCENTER +17 more | 29h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://walmart.wd504.myworkdayjobs.com/walmartexternal/job/Bardstown-KY/XMLNAME--USA--Pharmacy-Pre-Grad-Intern---WM_R-2740764) |
 | **CVS Health** | Pharmacy Intern | CO - Denver, VA - Alexandria, CA - Corona +655 more | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/FL---Miami/Pharmacy-Intern_R1019157) |
 | **Endurance Services** | Professional Liability Healthcare Underwriting Intern | Los Angeles, California | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://endurance.wd103.myworkdayjobs.com/sompointernational/job/Los-Angeles-California/Professional-Liability-Healthcare-Underwriting-Intern_R4806) |
 | **AstraZeneca** | Real World Evidence & Health Economics Outcomes Research Intern, PhD-Level | US - Wilmington - DE | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Wilmington---DE/Real-World-Evidence---Health-Economics-Outcomes-Research-Intern--PhD-Level_R-266966) |
 | **Houston Methodist** | Pharmacy Intern | HM Texas Medical Center - Dunn Tower | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://houstonmethodist.wd12.myworkdayjobs.com/GTI/job/HM-Texas-Medical-Center---Dunn-Tower/Pharmacy-Intern_JR-11815-1) |
 | **Bristol Myers Squibb** | Summer 2027 Intern, Cell Therapy Drug Product Process Development | Seattle 400 Dexter - WA - US | 2d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Seattle-400-Dexter---WA---US/Summer-2027-Intern--Cell-Therapy-Drug-Product-Process-Development_R1609738) |
-| **Sanofi** | Oncology Medical Affairs Student Worker | Østerbro | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://sanofi.wd3.myworkdayjobs.com/SANOFICareers/job/sterbro/Oncology-Medical-Affairs-Student-Worker_R2879353) |
-| **Sanofi** | Medical Affairs Intern – Neurology | Østerbro | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://sanofi.wd3.myworkdayjobs.com/SANOFICareers/job/sterbro/Medical-Affairs-Intern---Neurology_R2882716) |
-| **SLMG Saint Luke's Physician Group** | Nursing Intern, Medical Specialty | Saint Luke's East Hospital   \|   100 NE Saint Lukes Blvd   \|   Lees Summit   \|   MO | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://saintlukes.wd1.myworkdayjobs.com/saintlukeshealthcareers/job/Saint-Lukes-East-Hospital------100-NE-Saint-Lukes-Blvd------Lees-Summit------MO/Nursing-Intern--Medical-Specialty_JobReq0062445) |
-| **SLMG Saint Luke's Physician Group** | Nursing Intern | Saint Luke's South Hospital   \|   12300 Metcalf Ave   \|   Overland Park   \|   KS | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://saintlukes.wd1.myworkdayjobs.com/saintlukeshealthcareers/job/Saint-Lukes-South-Hospital------12300-Metcalf-Ave------Overland-Park------KS/Nursing-Intern_JobReq0062539) |
+| **Sanofi** | Oncology Medical Affairs Student Worker | Østerbro | 3d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://sanofi.wd3.myworkdayjobs.com/SANOFICareers/job/sterbro/Oncology-Medical-Affairs-Student-Worker_R2879353) |
+| **Sanofi** | Medical Affairs Intern – Neurology | Østerbro | 3d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://sanofi.wd3.myworkdayjobs.com/SANOFICareers/job/sterbro/Medical-Affairs-Intern---Neurology_R2882716) |
+| **SLMG Saint Luke's Physician Group** | Nursing Intern, Medical Specialty | Saint Luke's East Hospital   \|   100 NE Saint Lukes Blvd   \|   Lees Summit   \|   MO | 3d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://saintlukes.wd1.myworkdayjobs.com/saintlukeshealthcareers/job/Saint-Lukes-East-Hospital------100-NE-Saint-Lukes-Blvd------Lees-Summit------MO/Nursing-Intern--Medical-Specialty_JobReq0062445) |
+| **SLMG Saint Luke's Physician Group** | Nursing Intern | Saint Luke's South Hospital   \|   12300 Metcalf Ave   \|   Overland Park   \|   KS | 3d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://saintlukes.wd1.myworkdayjobs.com/saintlukeshealthcareers/job/Saint-Lukes-South-Hospital------12300-Metcalf-Ave------Overland-Park------KS/Nursing-Intern_JobReq0062539) |
 
-**[See all 165 →](listings/healthcare-pharmacy.md)**
+**[See all 161 →](listings/healthcare-pharmacy.md)**
 
 </details>
 
@@ -280,10 +280,10 @@ worth applying to. The other **8,089** are in the app, along with 400,000+ other
 | **Umusic** | Universal Music Group 2027 Summer Internship Program: Brand & Label Opportunities: Creative (Multiple Locations: CA, FL, NY & TN) | 7 Locations | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://umusic.wd5.myworkdayjobs.com/UMGUS/job/Santa-Monica-California/Universal-Music-Group-2027-Summer-Internship-Program--Brand---Label-Opportunities--Creative--Multiple-Locations--CA--FL--NY---TN-_UMG-28540) |
 | **Umusic** | Universal Music Group 2027 Summer Internship Program: Corporate Opportunities: Creative (Multiple Locations: CA & NY) | 2 Locations | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://umusic.wd5.myworkdayjobs.com/UMGUS/job/New-York-New-York/Universal-Music-Group-2027-Summer-Internship-Program--Corporate-Opportunities--Creative--Multiple-Locations--CA---NY-_UMG-28536) |
 | **Generac** | Industrial Design Intern | Waukesha, WI - USA | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://generac.wd5.myworkdayjobs.com/External/job/Waukesha-WI---USA/Industrial-Design-Intern_JR15337) |
-| **MSI - (Marvell Semiconductor Inc.) US** | Design for Test Intern, BS - Summer 2027 | 4 Locations | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://marvell.wd1.myworkdayjobs.com/marvellcareers/job/Morrisville-NC/Design-for-Test-Intern--BS---Summer-2027_2604511) |
-| **MSI - (Marvell Semiconductor Inc.) US** | Digital IC Design Intern, BS - Summer 2027 | Santa Clara, CA | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://marvell.wd1.myworkdayjobs.com/marvellcareers/job/Santa-Clara-CA/Digital-IC-Design-Intern--BS---Summer-2027_2603853-1) |
-| **Medline Industries** | MBA Intern, Product Management - Summer 2027 | 3 Locations | 2d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://medline.wd5.myworkdayjobs.com/medline/job/Northfield-Illinois/MBA-Intern--Product-Management---Summer-2027_R2615805) |
-| **Helen of Troy** | Digital Design Intern - OXO | USA - New York, New York | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://helenoftroy.wd503.myworkdayjobs.com/Main_HoT/job/USA---New-York-New-York/Digital-Design-Intern---OXO_R0006327) |
+| **MSI - (Marvell Semiconductor Inc.) US** | Design for Test Intern, BS - Summer 2027 | 4 Locations | 3d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://marvell.wd1.myworkdayjobs.com/marvellcareers/job/Morrisville-NC/Design-for-Test-Intern--BS---Summer-2027_2604511) |
+| **MSI - (Marvell Semiconductor Inc.) US** | Digital IC Design Intern, BS - Summer 2027 | Santa Clara, CA | 3d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://marvell.wd1.myworkdayjobs.com/marvellcareers/job/Santa-Clara-CA/Digital-IC-Design-Intern--BS---Summer-2027_2603853-1) |
+| **Medline Industries** | MBA Intern, Product Management - Summer 2027 | 3 Locations | 3d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://medline.wd5.myworkdayjobs.com/medline/job/Northfield-Illinois/MBA-Intern--Product-Management---Summer-2027_R2615805) |
+| **Helen of Troy** | Digital Design Intern - OXO | USA - New York, New York | 3d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://helenoftroy.wd503.myworkdayjobs.com/Main_HoT/job/USA---New-York-New-York/Digital-Design-Intern---OXO_R0006327) |
 | **MillerKnoll** | Interior Design Intern | 2 Locations | 3d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://millerknoll.wd1.myworkdayjobs.com/millerknoll/job/MI---Holland/Interior-Design-Intern_JR110119-1) |
 
 **[See all 66 →](listings/design-product.md)**
@@ -296,8 +296,8 @@ worth applying to. The other **8,089** are in the app, along with 400,000+ other
 | Company | Role | Location | Posted | H-1B history | Apply |
 |---|---|---|---|---|---|
 | **STV Inc** | Construction Management Intern - Summer 2027 | Empire State Building, New York, New York | 2d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://stvinc.wd5.myworkdayjobs.com/stv/job/Empire-State-Building-New-York-New-York/Construction-Management-Intern---Summer-2027_JR6225) |
-| **STV Inc** | Civil Engineering Intern - Spring 2027 | South Flower Street, Los Angeles, California | 3d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://stvinc.wd5.myworkdayjobs.com/stv/job/South-Flower-Street-Los-Angeles-California/Civil-Engineering-Intern---Spring-2027_JR6705) |
-| **STV Inc** | Structural Engineering Intern Spring 2027 | Austin, Texas | 3d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://stvinc.wd5.myworkdayjobs.com/stv/job/Austin-Texas/Structural-Engineering-Intern_JR6704) |
+| **STV Inc** | Civil Engineering Intern - Spring 2027 | South Flower Street, Los Angeles, California | 4d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://stvinc.wd5.myworkdayjobs.com/stv/job/South-Flower-Street-Los-Angeles-California/Civil-Engineering-Intern---Spring-2027_JR6705) |
+| **STV Inc** | Structural Engineering Intern Spring 2027 | Austin, Texas | 4d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://stvinc.wd5.myworkdayjobs.com/stv/job/Austin-Texas/Structural-Engineering-Intern_JR6704) |
 | **STV Inc** | Civil Engineering Intern - Summer 2027 | 2 Locations, Franklin, Tennessee, Acworth, Georgia +7 more | 4d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://stvinc.wd5.myworkdayjobs.com/stv/job/Lawrence-Township-New-Jersey/Civil-Engineering-Intern---Summer-2027_JR6636) |
 | **T.Y. Lin International** | Intern - Civil Engineering Techology | CA \| ON \| Toronto - 25 King Street West | 4d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://gi.wd1.myworkdayjobs.com/global_infrastructure/job/CA--ON--Toronto---25-King-Street-West/Intern---Civil-Engineering-Techology_6725) |
 | **The Aerospace** | 2027 Flight Loads Structural Dynamics Undergraduate Intern | El Segundo, CA | 4d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Flight-Loads-Structural-Dynamics-Undergraduate-Intern_R016671) |
@@ -316,14 +316,14 @@ worth applying to. The other **8,089** are in the app, along with 400,000+ other
 | Company | Role | Location | Posted | H-1B history | Apply |
 |---|---|---|---|---|---|
 | **Cloudflare** | Intern Program Manager (12 month contract) | Hybrid | 2d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://boards.greenhouse.io/cloudflare/jobs/8502397?gh_jid=8502397) |
-| **Nvidia** | Technical Program Management Intern, Nemotron - Summer 2027 | US, CA, Santa Clara | 2d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Program-Management-Intern--Nemotron---Summer-2027_JR2031578) |
-| **Leidos** | Migration Project Management Intern | 6314 Remote/Teleworker US | 2d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Migration-Project-Management-Intern_R-00198786) |
-| **Salesforce** | Summer 2027 Intern - Product & Program Management | 2 Locations | 2d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product---Program-Management_JR372808-1) |
-| **Capital One** | Sr. Associate - Students & Grads - Early Internship Program Manager | 2 Locations | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://capitalone.wd12.myworkdayjobs.com/capital_one/job/McLean-VA/Sr-Associate---Students---Grads---Early-Internship-Program-Manager_R1008043-1) |
+| **Nvidia** | Technical Program Management Intern, Nemotron - Summer 2027 | US, CA, Santa Clara | 3d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Program-Management-Intern--Nemotron---Summer-2027_JR2031578) |
+| **Leidos** | Migration Project Management Intern | 6314 Remote/Teleworker US | 3d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Migration-Project-Management-Intern_R-00198786) |
+| **Salesforce** | Summer 2027 Intern - Product & Program Management | 2 Locations | 3d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product---Program-Management_JR372808-1) |
+| **Capital One** | Sr. Associate - Students & Grads - Early Internship Program Manager | 2 Locations | 3d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://capitalone.wd12.myworkdayjobs.com/capital_one/job/McLean-VA/Sr-Associate---Students---Grads---Early-Internship-Program-Manager_R1008043-1) |
 | **MillerKnoll** | Tailored Studio Program Management Intern (Engineering) | MI - Holland | 3d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://millerknoll.wd1.myworkdayjobs.com/millerknoll/job/MI---Holland/Tailored-Studio-Program-Management-Intern--Engineering-_JR110248-1) |
-| **Baxter** | Intern - R&D Project Management | Round Lake, Illinois | 3d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://baxter.wd1.myworkdayjobs.com/baxter/job/Round-Lake-Illinois/Intern---R-D-Project-Management_JR-214290-1) |
-| **State Street** | Project Manager - Summer Internship-CRD | Burlington Massachusetts | 3d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://statestreet.wd1.myworkdayjobs.com/Global/job/Burlington-Massachusetts/Project-Manager---Summer-Internship-CRD_R-802513) |
-| **Leidos** | Project Management Intern | Camp Springs, MD | 3d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://leidos.wd5.myworkdayjobs.com/External/job/Camp-Springs-MD/Project-Management-Intern_R-00199442) |
+| **Baxter** | Intern - R&D Project Management | Round Lake, Illinois | 4d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://baxter.wd1.myworkdayjobs.com/baxter/job/Round-Lake-Illinois/Intern---R-D-Project-Management_JR-214290-1) |
+| **State Street** | Project Manager - Summer Internship-CRD | Burlington Massachusetts | 4d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://statestreet.wd1.myworkdayjobs.com/Global/job/Burlington-Massachusetts/Project-Manager---Summer-Internship-CRD_R-802513) |
+| **Leidos** | Project Management Intern | Camp Springs, MD | 4d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://leidos.wd5.myworkdayjobs.com/External/job/Camp-Springs-MD/Project-Management-Intern_R-00199442) |
 | **X-energy** | Project Controls and Project Management Intern | Gaithersburg, MD | 5d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://xenergy.wd5.myworkdayjobs.com/x-energyus/job/Gaithersburg-MD/Project-Controls-and-Project-Management-Intern_R101488-1) |
 
 **[See all 26 →](listings/project-program-management.md)**
@@ -336,8 +336,8 @@ worth applying to. The other **8,089** are in the app, along with 400,000+ other
 | Company | Role | Location | Posted | H-1B history | Apply |
 |---|---|---|---|---|---|
 | **Moog** | Intern, EHS | Buffalo, NY | 2d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://moog.wd5.myworkdayjobs.com/MOOG_External_Career_Site/job/Buffalo-NY/Intern--EHS_R-26-22181) |
-| **Archer Western Construction** | Safety Internship Program - South Central Texas Region 2026 – 2027 | 2 Locations | 2d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://walshgroup.wd12.myworkdayjobs.com/walshgroup/job/TX_San-Antonio/Safety-Internship-Program---South-Central-Texas-Region-2026---2027_JR17549) |
-| **Airbus Americas** | EHS intern | Tianjin - FAL TJ WC | 2d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://ag.wd3.myworkdayjobs.com/airbus/job/Tianjin---FAL-TJ-WC/EHS-intern_JR10467011) |
+| **Archer Western Construction** | Safety Internship Program - South Central Texas Region 2026 – 2027 | 2 Locations | 3d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://walshgroup.wd12.myworkdayjobs.com/walshgroup/job/TX_San-Antonio/Safety-Internship-Program---South-Central-Texas-Region-2026---2027_JR17549) |
+| **Airbus Americas** | EHS intern | Tianjin - FAL TJ WC | 3d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://ag.wd3.myworkdayjobs.com/airbus/job/Tianjin---FAL-TJ-WC/EHS-intern_JR10467011) |
 | **Ameren** | Safety Intern/CoOp | St. Louis, MO | 3d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://ameren.wd1.myworkdayjobs.com/External/job/St-Louis-MO/Safety-Intern-CoOp_033802-1) |
 | **Shamrock Foods** | Summer 2027 - Dairy Food Safety and Quality Assurance Intern | Phoenix, AZ, USA | 3d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://jobs.shamrockfoods.com/us/en/job/SUMME012124/) |
 | **Airbus Americas** | EHS intern | Tianjin - FAL TJ WC | 3d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://ag.wd3.myworkdayjobs.com/airbus/job/Tianjin---FAL-TJ-WC/EHS-intern_JR10466993) |
@@ -351,11 +351,11 @@ worth applying to. The other **8,089** are in the app, along with 400,000+ other
 </details>
 
 <details>
-<summary><b>🔨 Skilled Trades & Apprenticeships</b> — 174 openings</summary>
+<summary><b>🔨 Skilled Trades & Apprenticeships</b> — 172 openings</summary>
 
 | Company | Role | Location | Posted | H-1B history | Apply |
 |---|---|---|---|---|---|
-| **Giant Eagle** | Apprentice Meat Cutter | — | 38h | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://gianteagle.wd503.myworkdayjobs.com/GEExternalcareers/job/0043---Pine-Twp---Market-District/Apprentice-Meat-Cutter_399127) |
+| **Giant Eagle** | Apprentice Meat Cutter | — | 41h | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://gianteagle.wd503.myworkdayjobs.com/GEExternalcareers/job/0043---Pine-Twp---Market-District/Apprentice-Meat-Cutter_399127) |
 | **EnerSys** | Field Service Technician Intern (DOW SkillBridge) | East Syracuse, NY, US, 13057, Carrollton, TX, US, 75006 | 2d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://jobs.enersys.com/job/East-Syracuse-Field-Service-Technician-Intern-%28DOW-SkillBridge%29-NY-13057/1450505233/) |
 | **Sonic Automotive** | Powersports Apprentice Technician - Team Mancuso Powersports South | La Marque, TX, United States | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://jobs.smartrecruiters.com/sonicautomotive/744000167971989) |
 | **GEHC** | Surgery Field Engineer Apprentice - New Orleans | Remote | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Remote/Surgery-Field-Engineer-Apprentice---New-Orleans_R4050907-1) |
@@ -366,7 +366,7 @@ worth applying to. The other **8,089** are in the app, along with 400,000+ other
 | **Harvard University** | Arboretum Apprentice | Boston, MA, United States | 2d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://jobs.smartrecruiters.com/harvarduniversity/3743990017540426) |
 | **Giant Eagle** | Apprentice Baker | — | 2d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://gianteagle.wd503.myworkdayjobs.com/GEExternalcareers/job/4031---Barberton---Supermarket/Apprentice-Baker_393670) |
 
-**[See all 174 →](listings/skilled-trades-apprenticeships.md)**
+**[See all 172 →](listings/skilled-trades-apprenticeships.md)**
 
 </details>
 
@@ -378,20 +378,20 @@ worth applying to. The other **8,089** are in the app, along with 400,000+ other
 | **Umusic** | Universal Music Group 2027 Summer Internship: Ecommerce, Merchandise & Retail Opportunities: (Multiple Locations: CA, NY & PA) | 3 Locations | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://umusic.wd5.myworkdayjobs.com/UMGUS/job/Philadelphia-Pennsylvania/Universal-Music-Group-2027-Summer-Internship--Ecommerce--Merchandise---Retail-Opportunities---Multiple-Locations--CA--FL--NY--PA---TN-_UMG-28538) |
 | **Endurance Services** | Primary Retail Casualty Underwriting Intern | New York City, New York | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://endurance.wd103.myworkdayjobs.com/sompointernational/job/New-York-City-New-York/Primary-Retail-Casualty-Underwriting-Intern_R4805) |
 | **Kontoor Brands** | Summer Intern - Wrangler Female Merchandising | Greensboro, NC | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://kbi.wd5.myworkdayjobs.com/Kontoor/job/Greensboro-NC/Summer-Intern---Wrangler-Female-Merchandising_R-20261217-0002) |
-| **Tapestry** | Kate Spade Store Leadership Intern - Orlando, FL | Orlando, Florida, USA (Orlando International Premium Outlets - Kate Spade) | 2d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://tapestry.wd108.myworkdayjobs.com/tapestry_careers/job/Orlando-Florida-USA-Orlando-International-Premium-Outlets---Kate-Spade/Kate-Spade-Store-Leadership-Intern---Orlando--FL_JR24688) |
-| **Tapestry** | Coach Store Leadership Intern - Santa Clara, CA | Santa Clara, California, USA (Valley Fair - Coach) | 2d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://tapestry.wd108.myworkdayjobs.com/tapestry_careers/job/Santa-Clara-California-USA-Valley-Fair---Coach/Coach-Store-Leadership-Intern---Santa-Clara--CA_JR24270) |
-| **Tapestry** | Coach Store Leadership Intern - Boston, MA | Boston, Massachusetts, USA (Faneuil Hall - Coach) | 2d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://tapestry.wd108.myworkdayjobs.com/tapestry_careers/job/Boston-Massachusetts-USA-Faneuil-Hall---Coach/Coach-Store-Leadership-Intern---Boston--MA_JR24274-1) |
-| **Tapestry** | Kate Spade Store Leadership Intern - Commerce, CA | Commerce, California, USA (Citadel Outlets - Kate Spade) | 2d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://tapestry.wd108.myworkdayjobs.com/tapestry_careers/job/Commerce-California-USA-Citadel-Outlets---Kate-Spade/Kate-Spade-Store-Leadership-Intern---Commerce--CA_JR24687) |
-| **Tapestry** | Coach Store Leadership Intern - Commerce, CA | Commerce, California, USA (Citadel Outlets - Coach) | 2d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://tapestry.wd108.myworkdayjobs.com/tapestry_careers/job/Commerce-California-USA-Citadel-Outlets---Coach/Coach-Store-Leadership-Intern---Commerce--CA_JR24276-1) |
-| **Tapestry** | Coach Store Leadership Intern - Miami, FL | Miami, Florida, USA (Brickell City Centre - Coach) | 2d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://tapestry.wd108.myworkdayjobs.com/tapestry_careers/job/Miami-Florida-USA-Brickell-City-Centre---Coach/Coach-Store-Leadership-Intern---Miami--FL_JR24281) |
-| **Tapestry** | Coach Store Leadership Intern - San Diego, CA | San Diego, California, USA (Fashion Valley - Coach) | 2d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://tapestry.wd108.myworkdayjobs.com/tapestry_careers/job/San-Diego-California-USA-Fashion-Valley---Coach/Coach-Store-Leadership-Intern---San-Diego--CA_JR24269) |
+| **Tapestry** | Kate Spade Store Leadership Intern - Orlando, FL | Orlando, Florida, USA (Orlando International Premium Outlets - Kate Spade) | 3d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://tapestry.wd108.myworkdayjobs.com/tapestry_careers/job/Orlando-Florida-USA-Orlando-International-Premium-Outlets---Kate-Spade/Kate-Spade-Store-Leadership-Intern---Orlando--FL_JR24688) |
+| **Tapestry** | Coach Store Leadership Intern - Santa Clara, CA | Santa Clara, California, USA (Valley Fair - Coach) | 3d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://tapestry.wd108.myworkdayjobs.com/tapestry_careers/job/Santa-Clara-California-USA-Valley-Fair---Coach/Coach-Store-Leadership-Intern---Santa-Clara--CA_JR24270) |
+| **Tapestry** | Coach Store Leadership Intern - Boston, MA | Boston, Massachusetts, USA (Faneuil Hall - Coach) | 3d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://tapestry.wd108.myworkdayjobs.com/tapestry_careers/job/Boston-Massachusetts-USA-Faneuil-Hall---Coach/Coach-Store-Leadership-Intern---Boston--MA_JR24274-1) |
+| **Tapestry** | Kate Spade Store Leadership Intern - Commerce, CA | Commerce, California, USA (Citadel Outlets - Kate Spade) | 3d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://tapestry.wd108.myworkdayjobs.com/tapestry_careers/job/Commerce-California-USA-Citadel-Outlets---Kate-Spade/Kate-Spade-Store-Leadership-Intern---Commerce--CA_JR24687) |
+| **Tapestry** | Coach Store Leadership Intern - Commerce, CA | Commerce, California, USA (Citadel Outlets - Coach) | 3d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://tapestry.wd108.myworkdayjobs.com/tapestry_careers/job/Commerce-California-USA-Citadel-Outlets---Coach/Coach-Store-Leadership-Intern---Commerce--CA_JR24276-1) |
+| **Tapestry** | Coach Store Leadership Intern - Miami, FL | Miami, Florida, USA (Brickell City Centre - Coach) | 3d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://tapestry.wd108.myworkdayjobs.com/tapestry_careers/job/Miami-Florida-USA-Brickell-City-Centre---Coach/Coach-Store-Leadership-Intern---Miami--FL_JR24281) |
+| **Tapestry** | Coach Store Leadership Intern - San Diego, CA | San Diego, California, USA (Fashion Valley - Coach) | 3d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://tapestry.wd108.myworkdayjobs.com/tapestry_careers/job/San-Diego-California-USA-Fashion-Valley---Coach/Coach-Store-Leadership-Intern---San-Diego--CA_JR24269) |
 
 **[See all 64 →](listings/retail-hospitality.md)**
 
 </details>
 
 <details>
-<summary><b>🛠️ Engineering (general)</b> — 157 openings</summary>
+<summary><b>🛠️ Engineering (general)</b> — 156 openings</summary>
 
 | Company | Role | Location | Posted | H-1B history | Apply |
 |---|---|---|---|---|---|
@@ -404,18 +404,18 @@ worth applying to. The other **8,089** are in the app, along with 400,000+ other
 | **Western Digital** | Summer 2027 Intern - Signal Processing Engineer | Rochester, MN, United States | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://jobs.smartrecruiters.com/WesternDigital/744000167945329) |
 | **Amcor** | Product Development Engineering Intern - Summer | CORP Evansville Head Division Office IN | 2d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://amcor.wd5.myworkdayjobs.com/AMCOR_External_Career_Site/job/CORP-Evansville-Head-Division-Office-IN/Product-Development-Engineering-Intern---Summer_REQ_99851-2) |
 | **Corning** | Quality Engineering Intern - Summer 2027 | Hemlock, Michigan, United States, 48626 | 2d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://careers.corning.com/us/en/job/80718/) |
-| **Candu Energy** | Engineering Intern | SG.50 Cuscaden Road.HPL House | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://slihrms.wd3.myworkdayjobs.com/careers/job/SG50-Cuscaden-RoadHPL-House/Engineering-Intern_R-173878) |
+| **Candu Energy** | Engineering Intern | SG.50 Cuscaden Road.HPL House | 3d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://slihrms.wd3.myworkdayjobs.com/careers/job/SG50-Cuscaden-RoadHPL-House/Engineering-Intern_R-173878) |
 
-**[See all 157 →](listings/engineering-general.md)**
+**[See all 156 →](listings/engineering-general.md)**
 
 </details>
 
 <details>
-<summary><b>📁 More internships</b> — 767 openings</summary>
+<summary><b>📁 More internships</b> — 756 openings</summary>
 
 | Company | Role | Location | Posted | H-1B history | Apply |
 |---|---|---|---|---|---|
-| **T-Mobile** | Summer 2027 CSOC Internship | 3 Locations | 25h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-CSOC-Internship_REQ386277) |
+| **T-Mobile** | Summer 2027 CSOC Internship | 3 Locations | 29h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-CSOC-Internship_REQ386277) |
 | **IJM** | Learning & Development Intern - Summer 2027 | 2 Locations | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://ijm.wd5.myworkdayjobs.com/careers-ijm/job/United-States---Remote/Instructional-Design---Adult-Learning-Intern---Summer-2027_R-02784) |
 | **Hub International** | HUB International Internship Program Summer 2027 | 4 Locations, Wilmington, MA, Metairie, LA +5 more | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://hubinternational.wd1.myworkdayjobs.com/hubinternational/job/Culver-City---CA---600-Corporate-Pointe/Associate-Account-Manger--Commercial-Lines_R0038856) |
 | **Endurance Services** | Claims Intern | 2 Locations | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://endurance.wd103.myworkdayjobs.com/sompointernational/job/New-York-City-New-York/Claims-Intern_R4843) |
@@ -426,7 +426,7 @@ worth applying to. The other **8,089** are in the app, along with 400,000+ other
 | **Corning** | Devices and Systems Intern - Summer 2027 | Corning, New York, United States, 14831 | 2d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://careers.corning.com/us/en/job/79537/) |
 | **Umusic** | Universal Music Group 2027 Summer Internship Program: Global Technology (Graduate Student Program) | New York, New York | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://umusic.wd5.myworkdayjobs.com/UMGUS/job/New-York-New-York/Universal-Music-Group-2027-Summer-Internship-Program--Global-Technology--Graduate-Student-Program-_UMG-28535) |
 
-**[See all 767 →](listings/more-internships.md)**
+**[See all 756 →](listings/more-internships.md)**
 
 </details>
 
@@ -436,7 +436,7 @@ worth applying to. The other **8,089** are in the app, along with 400,000+ other
 
 | This repository | CareerKernel |
 |---|---|
-| 2,494 openings from the last 14 days | **10,583** internships, plus 400,000+ other roles |
+| 2,471 openings from the last 14 days | **10,583** internships, plus 400,000+ other roles |
 | internships only | Internships, new grad, part-time and full-time, each with its own tab |
 | Company, role, location, link | Full descriptions, seniority and employment type |
 | Direct application links | Application autofill — fills the form, leaves it for you to review |
@@ -465,7 +465,7 @@ date are not shown here at all, because this list is defined by that date.
 **When a posting disappears** from the employer's board it is removed here on the next
 rebuild, rather than left to rot.
 
-**A tick in the H-1B history column** (1,127 of 2,494 listings) means that employer has approvals in
+**A tick in the H-1B history column** (1,121 of 2,471 listings) means that employer has approvals in
 USCIS records for fiscal years 2019–2023. It describes the employer's history. It is
 not a promise about this role, and a blank means no record rather than a refusal.
 

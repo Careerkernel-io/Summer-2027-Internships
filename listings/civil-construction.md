@@ -2,15 +2,15 @@
 
 # 🏗️ Civil & Construction
 
-33 internships posted in the last 14 days, newest first. Last rebuilt 21 December 2026, 08:48 UTC.
+33 internships posted in the last 14 days, newest first. Last rebuilt 21 December 2026, 12:30 UTC.
 
 [← All categories](../README.md) · [Search every opening on CareerKernel](https://careerkernel.io/?utm_source=github&utm_campaign=internships)
 
 | Company | Role | Location | Posted | H-1B history | Apply |
 |---|---|---|---|---|---|
 | **STV Inc** | Construction Management Intern - Summer 2027 | Empire State Building, New York, New York | 2d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://stvinc.wd5.myworkdayjobs.com/stv/job/Empire-State-Building-New-York-New-York/Construction-Management-Intern---Summer-2027_JR6225) |
-| **STV Inc** | Civil Engineering Intern - Spring 2027 | South Flower Street, Los Angeles, California | 3d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://stvinc.wd5.myworkdayjobs.com/stv/job/South-Flower-Street-Los-Angeles-California/Civil-Engineering-Intern---Spring-2027_JR6705) |
-| **STV Inc** | Structural Engineering Intern Spring 2027 | Austin, Texas | 3d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://stvinc.wd5.myworkdayjobs.com/stv/job/Austin-Texas/Structural-Engineering-Intern_JR6704) |
+| **STV Inc** | Civil Engineering Intern - Spring 2027 | South Flower Street, Los Angeles, California | 4d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://stvinc.wd5.myworkdayjobs.com/stv/job/South-Flower-Street-Los-Angeles-California/Civil-Engineering-Intern---Spring-2027_JR6705) |
+| **STV Inc** | Structural Engineering Intern Spring 2027 | Austin, Texas | 4d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://stvinc.wd5.myworkdayjobs.com/stv/job/Austin-Texas/Structural-Engineering-Intern_JR6704) |
 | **STV Inc** | Civil Engineering Intern - Summer 2027 | 2 Locations, Franklin, Tennessee, Acworth, Georgia +7 more | 4d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://stvinc.wd5.myworkdayjobs.com/stv/job/Lawrence-Township-New-Jersey/Civil-Engineering-Intern---Summer-2027_JR6636) |
 | **T.Y. Lin International** | Intern - Civil Engineering Techology | CA \| ON \| Toronto - 25 King Street West | 4d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://gi.wd1.myworkdayjobs.com/global_infrastructure/job/CA--ON--Toronto---25-King-Street-West/Intern---Civil-Engineering-Techology_6725) |
 | **The Aerospace** | 2027 Flight Loads Structural Dynamics Undergraduate Intern | El Segundo, CA | 4d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Flight-Loads-Structural-Dynamics-Undergraduate-Intern_R016671) |
@@ -33,10 +33,10 @@
 | **PulteGroup** | Construction Intern Summer 2027 - Raleigh | Raleigh, North Carolina | 5d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://pultegroup.wd1.myworkdayjobs.com/pgi/job/Raleigh-North-Carolina/Construction-Intern-Summer-2027---Raleigh_JR9923) |
 | **HF Sinclair** | Intern, Construction - Project Controls | Tulsa, OK, US, 74107 | 5d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://careers.hfsinclair.com/job/Tulsa-Intern%2C-Construction-Project-Controls-OK-74107/1459260800/) |
 | **PulteGroup** | Construction Intern Summer 2027 - Houston | Houston, TX | 5d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://pultegroup.wd1.myworkdayjobs.com/pgi/job/Houston-TX/Construction-Intern-Summer-2027---Houston_JR9869) |
-| **X-energy** | Civil Engineering Internship - Summer 2027 | Gaithersburg, MD | 6d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://xenergy.wd5.myworkdayjobs.com/x-energyus/job/Gaithersburg-MD/Civil-Engineering-Internship---Summer-2027_R101321) |
+| **X-energy** | Civil Engineering Internship - Summer 2027 | Gaithersburg, MD | 7d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://xenergy.wd5.myworkdayjobs.com/x-energyus/job/Gaithersburg-MD/Civil-Engineering-Internship---Summer-2027_R101321) |
 | **Fluor** | Structural Engineering Intern (Part-Time) | Aliso Viejo, US-CA, United States | 10d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://careers.fluor.com/careers/job/1099557654301) |
-| **Racetrac** | Civil Engineering Intern | 200 Galleria Parkway SE Suite 900 Atlanta, GA 30339 | 12d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://racetrac.wd5.myworkdayjobs.com/SSC/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Civil-Engineering-Intern_R10021033) |
-| **Racetrac** | Construction Intern | 200 Galleria Parkway SE Suite 900 Atlanta, GA 30339 | 12d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://racetrac.wd5.myworkdayjobs.com/SSC/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Construction-Intern_R10021805) |
+| **Racetrac** | Civil Engineering Intern | 200 Galleria Parkway SE Suite 900 Atlanta, GA 30339 | 13d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://racetrac.wd5.myworkdayjobs.com/SSC/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Civil-Engineering-Intern_R10021033) |
+| **Racetrac** | Construction Intern | 200 Galleria Parkway SE Suite 900 Atlanta, GA 30339 | 13d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://racetrac.wd5.myworkdayjobs.com/SSC/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Construction-Intern_R10021805) |
 | **Taylor Morrison** | Construction Intern | IN - Indianapolis Division Office | 13d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://taylormorrison.wd1.myworkdayjobs.com/TAYLORMORRISONCareers/job/IN---Indianapolis-Division-Office/Construction-Intern_R0014624) |
 | **Granite Construction** | Construction Engineer Intern | 2 Locations | 13d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://granite.wd1.myworkdayjobs.com/careers/job/Memphis-Tennessee/Construction-Engineer-Intern_R0000008577) |
 | **Pape-Dawson, Florida** | 2027 Summer Internship - Civil Engineering | 2 Locations, 4 Locations | 13d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://papedawson.wd12.myworkdayjobs.com/pde/job/Marietta/XMLNAME-2027-Summer-Internship---Civil-Engineering_JR101550) |
@@ -44,7 +44,7 @@
 
 ---
 
-> ### 8,089 more internships are open right now
+> ### 8,112 more internships are open right now
 >
 > This list is the **last 14 days**. **CareerKernel** holds all 10,583 open internships and 400,000+ other openings from 2,781 employer career pages — searchable by field, location, employer and seniority, with the dead ones already removed and applications autofilled.
 >

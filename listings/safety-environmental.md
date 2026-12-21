@@ -2,15 +2,15 @@
 
 # 🦺 Safety & Environmental
 
-16 internships posted in the last 14 days, newest first. Last rebuilt 21 December 2026, 08:48 UTC.
+16 internships posted in the last 14 days, newest first. Last rebuilt 21 December 2026, 12:30 UTC.
 
 [← All categories](../README.md) · [Search every opening on CareerKernel](https://careerkernel.io/?utm_source=github&utm_campaign=internships)
 
 | Company | Role | Location | Posted | H-1B history | Apply |
 |---|---|---|---|---|---|
 | **Moog** | Intern, EHS | Buffalo, NY | 2d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://moog.wd5.myworkdayjobs.com/MOOG_External_Career_Site/job/Buffalo-NY/Intern--EHS_R-26-22181) |
-| **Archer Western Construction** | Safety Internship Program - South Central Texas Region 2026 – 2027 | 2 Locations | 2d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://walshgroup.wd12.myworkdayjobs.com/walshgroup/job/TX_San-Antonio/Safety-Internship-Program---South-Central-Texas-Region-2026---2027_JR17549) |
-| **Airbus Americas** | EHS intern | Tianjin - FAL TJ WC | 2d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://ag.wd3.myworkdayjobs.com/airbus/job/Tianjin---FAL-TJ-WC/EHS-intern_JR10467011) |
+| **Archer Western Construction** | Safety Internship Program - South Central Texas Region 2026 – 2027 | 2 Locations | 3d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://walshgroup.wd12.myworkdayjobs.com/walshgroup/job/TX_San-Antonio/Safety-Internship-Program---South-Central-Texas-Region-2026---2027_JR17549) |
+| **Airbus Americas** | EHS intern | Tianjin - FAL TJ WC | 3d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://ag.wd3.myworkdayjobs.com/airbus/job/Tianjin---FAL-TJ-WC/EHS-intern_JR10467011) |
 | **Ameren** | Safety Intern/CoOp | St. Louis, MO | 3d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://ameren.wd1.myworkdayjobs.com/External/job/St-Louis-MO/Safety-Intern-CoOp_033802-1) |
 | **Shamrock Foods** | Summer 2027 - Dairy Food Safety and Quality Assurance Intern | Phoenix, AZ, USA | 3d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://jobs.shamrockfoods.com/us/en/job/SUMME012124/) |
 | **Airbus Americas** | EHS intern | Tianjin - FAL TJ WC | 3d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://ag.wd3.myworkdayjobs.com/airbus/job/Tianjin---FAL-TJ-WC/EHS-intern_JR10466993) |
@@ -20,14 +20,14 @@
 | **GE Vernova** | GE Vernova Nuclear EHS Intern - 12 month co-op | Markham | 5d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Markham/GE-Vernova-Nuclear-EHS-Intern---12-month-co-op_R5055380-2) |
 | **Honeywell** | HSE Intern (Bachelor's) OH or NE | Geneva, OH, United States | 6d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/160510/) |
 | **Cintas** | Intern - First Aid and Safety | Summerville, SC, US, 29486, Tualatin, OR, US, 97062, West Chester, OH, US, 45069 +7 more | 6d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://careers.cintas.com/job/Summerville-Intern-First-Aid-and-Safety-SC-29486/1458995700/) |
-| **X-energy** | Safety Analysis Intern | Gaithersburg, MD | 6d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://xenergy.wd5.myworkdayjobs.com/x-energyus/job/Gaithersburg-MD/Safety-Analysis-Intern_R101472-1) |
+| **X-energy** | Safety Analysis Intern | Gaithersburg, MD | 7d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://xenergy.wd5.myworkdayjobs.com/x-energyus/job/Gaithersburg-MD/Safety-Analysis-Intern_R101472-1) |
 | **Arizona State University** | Management Intern - Aquatics and Safety Education | Campus: Tempe | 9d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://asu.wd1.myworkdayjobs.com/asustaffcareers/job/Campus-Tempe/Management-Intern---Aquatics-and-Safety-Education_JR129514) |
 | **Clark Construction Group - California** | Safety Summer Associate (Summer 2027) | Richmond, VA; Charlottesville, VA; Fredericksburg, VA; Louisa, VA, San Francisco, CA, San Diego, CA +5 more | 11d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://clark.wd503.myworkdayjobs.com/clarkexternal/job/Richmond-VA/Safety-Summer-Associate--Summer-2027-_R5024849) |
-| **Lhoist** | Safety Intern | USA - Alabama - Calera | 12d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://lhoist.wd3.myworkdayjobs.com/Careers/job/USA---Alabama---Calera/Safety-Intern_R-011052-2) |
+| **Lhoist** | Safety Intern | USA - Alabama - Calera | 13d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://lhoist.wd3.myworkdayjobs.com/Careers/job/USA---Alabama---Calera/Safety-Intern_R-011052-2) |
 
 ---
 
-> ### 8,089 more internships are open right now
+> ### 8,112 more internships are open right now
 >
 > This list is the **last 14 days**. **CareerKernel** holds all 10,583 open internships and 400,000+ other openings from 2,781 employer career pages — searchable by field, location, employer and seniority, with the dead ones already removed and applications autofilled.
 >
